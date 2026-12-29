@@ -23,7 +23,9 @@ workflow_templates/
 │   ├── media_video/        # Video generation templates
 │   ├── media_other/        # Audio, 3D, utilities
 │   ├── media_assets_01/    # Frozen asset shard 01
-│   ├── media_assets_02/    # Active asset shard (new templates)
+│   ├── media_assets_02/    # Frozen asset shard
+│   ├── media_assets_03/    # Frozen asset shard
+│   ├── media_assets_04/    # Active asset shard (new templates)
 │   ├── meta/               # Meta package aggregating all above
 │   └── blueprints/         # Subgraph blueprints package
 ├── scripts/                # Python: validation, sync, i18n (see scripts/README.md)
@@ -207,8 +209,10 @@ Templates in `bundles.json` map to Python packages:
 | `media-image` | Image generation/editing      | **Frozen** (0.3.160, **85.3 MB** on PyPI) |
 | `media-video` | Video generation              | **Frozen** (0.3.101, **99.5 MB** on PyPI) |
 | `media-other` | Audio, 3D, utilities          | **Frozen** (0.3.229, **85.0 MB** on PyPI) |
-| `media-assets-01` | Template thumbnails/media (shard 01) | **Frozen** (0.1.47, **89.8 MB** on PyPI) |
-| `media-assets-02` | **New** template thumbnails/media | Active |
+| `media-assets-01` | Template thumbnails/media (shard 01) | **Frozen** (0.1.48, **89.8 MB** on PyPI) |
+| `media-assets-02` | Template thumbnails/media (shard 02) | **Frozen** (0.1.36, **91.3 MB** on PyPI) |
+| `media-assets-03` | Template thumbnails/media (shard 03) | **Frozen** (0.1.20) |
+| `media-assets-04` | **New** template thumbnails/media | Active — new media goes here, never into a frozen bundle |
 
 Frozen media bundles: [`scripts/docs/frozen_bundles.md`](scripts/docs/frozen_bundles.md) (why frozen, CI, publishing).
 
@@ -364,15 +368,15 @@ All Vue components MUST use standard Vue 3 Composition API and idiomatic Astro p
 
 ## Claude Skills Available
 
-- `/managing-templates` — Add or rename workflow templates (files, index, bundles, i18n, sync)
+- `/managing-templates` — Add or rename workflow templates and create, replace or audit their covers
 - `/managing-bundles` — Move templates between bundles, reorder
-- `/managing-thumbnails` — Add/replace/audit thumbnails
 - `/managing-mcp-index` — Sync and AI-enhance `index.mcp.json` for MCP tools
 - `/managing-translations` — Sync/check translations across 11 languages
 - `/editing-site-content` — Edit site page content with overrides
 - `/regenerating-ai-content` — Regenerate AI descriptions, manage cache
 - `/managing-use-case-pages` — Create/edit SEO use-case landing pages (supply checks, content, quality gates, PR)
 - `/importing-subgraphs` — Import and register subgraph blueprints
+- `/handing-off-private-releases` — Hand an unpushed (private model) release branch to a colleague via one zip (git bundle + English handoff file)
 
 ## Important Docs
 

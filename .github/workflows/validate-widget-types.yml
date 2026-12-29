@@ -1,0 +1,235 @@
+name: Validate Widget Value Types
+
+# Blocks a template or blueprint whose saved widget value has the wrong JSON
+# type for its node input (e.g. "1536" stored for an INT widget — PM-2173).
+# The node baseline is the /object_info of ComfyUI master started on CPU, so V3
+# (IO.*.Input) node schemas are covered, which a static source scan cannot read.
+#
+# master moves, so a schema change upstream can surface a finding in a template
+# nobody touched. On pull requests only findings in the PR's changed templates and
+# blueprints fail the job (slot and coercible type); the rest are skipped. Label
+# the PR `full-scan` to fail on slot/schema drift library-wide while keeping
+# coercible mismatches PR-scoped. On push and manual runs coercible findings fail;
+# slot/schema drift is warning-only until the library backlog is cleared.
+# Adding or removing the full-scan label re-runs this job (labeled/unlabeled).
+#
+# The job fails closed when a ComfyUI node module does not import: its node types
+# would be missing from /object_info and the check skips unknown types, so an
+# incomplete baseline would pass silently. A broken ComfyUI master therefore
+# blocks template PRs until it is fixed upstream (re-run the job then).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'templates/**'
+      - 'blueprints/**'
+      - 'scripts/validate/check_widget_types.py'
+      - 'scripts/validate/test_check_widget_types.py'
+      - 'scripts/lib/locale_index_files.py'
+      - '.github/workflows/validate-widget-types.yml'
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # pull_request has no path filter, so this check reports on every PR and can be
+  # a required check (a path-filtered required check never reports on other PRs
+  # and blocks them). A PR that changes none of the paths below skips `validate`,
+  # which a required check counts as passing.
+  changes:
+    if: >-
+      (github.event.action != 'labeled' && github.event.action != 'unlabeled') ||
+      github.event.label.name == 'full-scan'
+    runs-on: ubuntu-latest
+    outputs:
+      relevant: ${{ steps.diff.outputs.relevant }}
+    steps:
+      - name: Checkout workflow templates
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: .github
+      - id: diff
+        env:
+          FULL_SCAN: ${{ contains(github.event.pull_request.labels.*.name, 'full-scan') }}
+          BASE_SHA: HEAD^1
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != pull_request ] || [ "$FULL_SCAN" = true ]; then
+            echo "relevant=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if git diff --name-only "$BASE_SHA" HEAD -- \
+              templates/ blueprints/ \
+              scripts/validate/check_widget_types.py \
+              scripts/validate/test_check_widget_types.py \
+              scripts/lib/locale_index_files.py \
+              .github/workflows/validate-widget-types.yml | grep -q .; then
+            echo "relevant=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "relevant=false" >> "$GITHUB_OUTPUT"
+            echo "No template, blueprint or widget-check changes; skipping validate."
+          fi
+
+  validate:
+    needs: changes
+    if: needs.changes.outputs.relevant == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      report: ${{ steps.report.outputs.body }}
+    steps:
+      - name: Checkout workflow templates
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout: |
+            templates/*.json
+            blueprints/*.json
+            scripts/validate/check_widget_types.py
+            scripts/validate/test_check_widget_types.py
+            scripts/lib/locale_index_files.py
+          sparse-checkout-cone-mode: false
+
+      - name: Checkout ComfyUI master
+        uses: actions/checkout@v7
+        with:
+          repository: Comfy-Org/ComfyUI
+          ref: master
+          path: comfyui
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: comfyui/requirements.txt
+
+      - name: Run unit tests
+        working-directory: scripts/validate
+        env:
+          PYTHONPATH: ../lib
+        run: python -m unittest test_check_widget_types -v
+
+      - name: Install ComfyUI (CPU)
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+          grep -v '^comfyui-workflow-templates' comfyui/requirements.txt > comfyui-requirements.txt
+          pip install -r comfyui-requirements.txt
+
+      - name: Dump /object_info from ComfyUI
+        run: |
+          cd comfyui
+          python main.py --cpu --listen 127.0.0.1 --port 8188 > ../comfyui.log 2>&1 &
+          cd ..
+          for _ in $(seq 1 90); do
+            if curl -fsS -o object_info.json http://127.0.0.1:8188/object_info; then
+              break
+            fi
+            sleep 2
+          done
+          if [ ! -s object_info.json ]; then
+            echo "::error::ComfyUI did not serve /object_info"
+            tail -n 100 comfyui.log
+            exit 1
+          fi
+          python -c "import json; print(len(json.load(open('object_info.json'))), 'node types')"
+          # A node module that fails to import is silently absent from
+          # /object_info, and the check skips node types it does not know.
+          if grep -E "IMPORT FAILED|Cannot import" comfyui.log; then
+            echo "::error::Some ComfyUI node modules failed to import; the baseline is incomplete"
+            exit 1
+          fi
+
+      - name: Upload /object_info baseline
+        # Lets a template author reproduce a finding locally without starting ComfyUI:
+        # python3 scripts/validate/check_widget_types.py --object-info object_info.json templates blueprints
+        uses: actions/upload-artifact@v4
+        with:
+          name: object_info
+          path: object_info.json
+          retention-days: 14
+
+      - name: List workflows changed by this PR
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: HEAD^1
+        run: |
+          git diff --name-only --diff-filter=AMR "$BASE_SHA" HEAD -- \
+            'templates/*.json' 'blueprints/*.json' > changed_workflows.txt
+          cat changed_workflows.txt
+
+      - name: Check widget value types
+        env:
+          FULL_SCAN: ${{ contains(github.event.pull_request.labels.*.name, 'full-scan') }}
+        run: |
+          blocking=()
+          full_scan=()
+          if [ -f changed_workflows.txt ]; then
+            blocking=(--blocking-files changed_workflows.txt)
+            if [ "$FULL_SCAN" = "true" ]; then
+              full_scan=(--full-scan)
+            fi
+          fi
+          set -o pipefail
+          python scripts/validate/check_widget_types.py \
+            --object-info object_info.json "${blocking[@]}" "${full_scan[@]}" templates blueprints | tee widget-check.log
+
+      - name: Prepare full-scan widget findings
+        id: report
+        if: always() && contains(github.event.pull_request.labels.*.name, 'full-scan')
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs')
+            if (!fs.existsSync('widget-check.log')) return
+            const lines = fs.readFileSync('widget-check.log', 'utf8').split('\n')
+            const summary = lines.find(l => l.startsWith('Checked '))
+            if (!summary) return
+            const findings = lines.filter(l => /^::(error|warning) file=/.test(l))
+              .map(l => l.replace(/^::(error|warning) file=.*?::/, '$1: ').replaceAll('`', "'"))
+            const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`
+            const details = findings.join('\n')
+            core.setOutput('body', [
+              '### Widget full scan', summary, '',
+              'Match each widget to the current node schema and re-export affected workflows.',
+              '', '```text', details.slice(0, 56000) || 'No findings.', '```',
+              `[Complete check log](${run})`
+            ].join('\n'))
+
+  comment:
+    needs: validate
+    if: always() && needs.validate.outputs.report != '' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Update widget full scan comment
+        uses: actions/github-script@v7
+        env:
+          REPORT: ${{ needs.validate.outputs.report }}
+        with:
+          script: |
+            const marker = '<!-- widget-full-scan -->'
+            const body = marker + '\n' + process.env.REPORT
+            const {owner, repo} = context.repo
+            const issue_number = context.issue.number
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner, repo, issue_number, per_page: 100
+            })
+            const previous = comments.find(c => c.user.login === 'github-actions[bot]' && c.body?.startsWith(marker))
+            if (previous) {
+              await github.rest.issues.updateComment({owner, repo, comment_id: previous.id, body})
+            } else {
+              await github.rest.issues.createComment({owner, repo, issue_number, body})
+            }

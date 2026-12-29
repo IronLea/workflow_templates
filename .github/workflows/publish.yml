@@ -260,7 +260,7 @@ jobs:
           
           # Check for package version changes (primary trigger)
           echo -e "\n--- Checking for changed package versions ---"
-          for pkg in core json media_api media_video media_image media_other media_assets_01 media_assets_02 blueprints; do
+          for pkg in core json media_api media_video media_image media_other media_assets_01 media_assets_02 media_assets_03 media_assets_04 blueprints; do
             if echo "$CHANGED_FILES" | grep -q "packages/$pkg/pyproject.toml"; then
               PACKAGES="$PACKAGES $pkg"
               echo "✓ Will publish $pkg (version file changed)"
@@ -353,6 +353,9 @@ jobs:
           # This should never fail if PR validation worked, but adding as failsafe
           ./scripts/ci/validate_bundles.sh
 
+      # Final safety net: even if a release PR somehow missed committing a
+      # refreshed manifest, regenerate immediately before the PyPI build so we
+      # never ship stale sha256 entries (#1091).
       - name: Sync manifest and bundle assets
         if: needs.check-pr-label.outputs.should-publish == 'true'
         run: |

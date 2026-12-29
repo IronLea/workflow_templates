@@ -1,6 +1,7 @@
 {
   "Black Forest Labs": "logo/bfl.png",
   "BRIA": "logo/bria.png",
+  "Breeze Blue": "logo/breezeblue.png",
   "ByteDance": "logo/bytedance.png",
   "Google": "logo/google.png",
   "Hunyuan": "logo/hunyuan.png",
@@ -9,6 +10,7 @@
   "Lightricks": "logo/lightricks.png",
   "Luma": "logo/luma.png",
   "MiniMax": "logo/minimax.png",
+  "Mirelo": "logo/mirelo.png",
   "Mochi": "logo/mochi.png",
   "OpenAI": "logo/openai.png",
   "Pika": "logo/pika.png",
@@ -40,5 +42,8 @@
   "HeyGen": "logo/heygen.png",
   "Fish Audio": "logo/fish-audio.png",
   "meta": "logo/meta.jpg",
-  "Pruna": "logo/pruna.webp"
+  "Pruna": "logo/pruna.webp",
+  "Higgsfield": "logo/higgsfield.png",
+  "VEED": "logo/veed.png",
+  "Creatify": "logo/creatify.png"
 }

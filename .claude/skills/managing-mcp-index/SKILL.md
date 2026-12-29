@@ -83,6 +83,10 @@ MCP templates. The normal `npm run sync` and release CI run MCP sync before bund
 | `description`, `io` (polished) | `template_cache.json` | AI or manual; hash-gated |
 | `description` (AI only) | `enhance_descriptions.py` | English; references `models_registry.json` |
 
+### Reviewing English descriptions
+
+Apply [Writing catalog descriptions](../managing-templates/SKILL.md#writing-catalog-descriptions) to synced and enhanced copy. Include the model variant, the capability that distinguishes this workflow and a concrete use case. Keep detailed input lists in `io`. Check whether a matching cache entry still describes an old demo. Update the appropriate source and re-run sync, then read the resulting `description` in `templates/index.mcp.json`.
+
 ### `recommend` tiers (from `usage`)
 
 | Usage | Label |
@@ -94,7 +98,7 @@ MCP templates. The normal `npm run sync` and release CI run MCP sync before bund
 | ≥ 50 | `low` |
 | < 50 | `not_recommended` |
 
-**Applied / Use Cases category floor:** never below `low` (no `not_recommended`). Applies to Product & Ads, Character & Fashion, Brand & Design, and legacy Use Cases.
+**Applied / Use Cases category floor:** never below `low` (no `not_recommended`). Applies to Product & Ads, Characters & Avatars, Brand & Design, and legacy Use Cases.
 
 **New-template floor (≤30 days since `date`):** never below `medium` when usage is still low (same window as freshness `new`).
 
@@ -161,7 +165,7 @@ python3 scripts/mcp/import_template_cache.py
 1. `npm run mcp` — refresh structured fields and merge cache.
 2. `npm run mcp:ai` / `npm run mcp:models` — if AI copy needed.
 3. Commit `index.mcp.json` and relevant `scripts/data/mcp/*.json` files.
-4. Bump `pyproject.toml` version if template assets changed (repo convention).
+4. Leave the root version and `release` label unchanged for MCP or asset edits. For a requested package release, follow [managing-releases](../managing-releases/SKILL.md).
 
 ## Reference Docs
 

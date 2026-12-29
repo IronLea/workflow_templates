@@ -1,19 +1,19 @@
 {
   "id": "083c898c-0a6e-4f9a-b9c1-7e8ce36506da",
   "revision": 0,
-  "last_node_id": 19,
-  "last_link_id": 15,
+  "last_node_id": 50,
+  "last_link_id": 19,
   "nodes": [
     {
-      "id": 4,
-      "type": "OpenAIChatConfig",
+      "id": 21,
+      "type": "PrimitiveStringMultiline",
       "pos": [
-        -6240,
-        2510
+        0,
+        0
       ],
       "size": [
-        390,
-        230
+        330,
+        220
       ],
       "flags": {},
       "order": 0,
@@ -21,57 +21,59 @@
       "inputs": [],
       "outputs": [
         {
-          "name": "OPENAI_CHAT_CONFIG",
-          "type": "OPENAI_CHAT_CONFIG",
+          "name": "STRING",
+          "type": "STRING",
           "links": [
-            3
+            17
           ]
         }
       ],
       "properties": {
-        "Node name for S&R": "OpenAIChatConfig",
-        "cnr_id": "comfy-core",
-        "ver": "0.20.1"
+        "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "auto",
-        4096,
-        "You are an AI specialized in image-to-text prompt generation. Analyze the given image carefully and describe it in a detailed, structured, and prompt-friendly format. Include elements such as subject, clothing, style, environment, lighting, composition, color palette, mood, camera angle, and any other relevant visual details. Your output should resemble a high-quality text-to-image prompt that can help recreate the image. Use concise, descriptive language. Do not include explanations, just output the prompt."
-      ]
+        "A night train crossing a snowy mountain pass at blue hour."
+      ],
+      "widgets_values_named": {
+        "value": "A night train crossing a snowy mountain pass at blue hour."
+      },
+      "title": "Your idea"
     },
     {
-      "id": 3,
-      "type": "OpenAIChatNode",
+      "id": 20,
+      "type": "OpenAIChatNodeV2",
       "pos": [
-        -5810,
-        2080
+        400,
+        0
       ],
       "size": [
-        400,
-        580
+        430,
+        425
       ],
       "flags": {},
-      "order": 2,
+      "order": 1,
       "mode": 0,
-      "showAdvanced": false,
+      "showAdvanced": true,
       "inputs": [
         {
-          "name": "images",
+          "name": "model.images.image_1",
           "shape": 7,
           "type": "IMAGE",
-          "link": 4
-        },
-        {
-          "name": "files",
-          "shape": 7,
-          "type": "OPENAI_INPUT_FILES",
           "link": null
         },
         {
-          "name": "advanced_options",
+          "name": "model.prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "model.prompt"
+          },
+          "link": 17
+        },
+        {
+          "name": "model.files",
           "shape": 7,
-          "type": "OPENAI_CHAT_CONFIG",
-          "link": 3
+          "type": "OPENAI_INPUT_FILES",
+          "link": null
         }
       ],
       "outputs": [
@@ -79,81 +81,53 @@
           "name": "STRING",
           "type": "STRING",
           "links": [
-            15
+            19
           ]
         }
       ],
       "properties": {
-        "Node name for S&R": "OpenAIChatNode",
-        "cnr_id": "comfy-core",
-        "ver": "0.20.1"
+        "Node name for S&R": "OpenAIChatNodeV2"
       },
       "widgets_values": [
-        "Describe this image",
-        false,
-        "gpt-5.6-sol"
+        "gpt-6.3-astra",
+        "",
+        "medium",
+        4096,
+        42,
+        "randomize",
+        "Expand the user’s idea into one cinematic video prompt for a single six-second shot. Preserve the subject. Specify framing, one camera move, visible action, light, atmosphere and the final frame. Use concrete language and 55–85 words. Return only the prompt."
       ],
+      "widgets_values_named": {
+        "model": "gpt-6.3-astra",
+        "model.prompt": "",
+        "model.reasoning_effort": "medium",
+        "model.max_output_tokens": 4096,
+        "model.seed": 42,
+        "control_after_generate": "randomize",
+        "model.system_prompt": "Expand the user’s idea into one cinematic video prompt for a single six-second shot. Preserve the subject. Specify framing, one camera move, visible action, light, atmosphere and the final frame. Use concrete language and 55–85 words. Return only the prompt."
+      },
       "color": "#432",
       "bgcolor": "#653"
-    },
-    {
-      "id": 5,
-      "type": "LoadImage",
-      "pos": [
-        -6230,
-        2080
-      ],
-      "size": [
-        370,
-        370
-      ],
-      "flags": {},
-      "order": 1,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            4
-          ]
-        },
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": null
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "LoadImage",
-        "cnr_id": "comfy-core",
-        "ver": "0.20.1"
-      },
-      "widgets_values": [
-        "example.png",
-        "image"
-      ]
     },
     {
       "id": 19,
       "type": "SaveText",
       "pos": [
-        -5370,
-        2080
+        900,
+        0
       ],
       "size": [
-        580,
-        580
+        430,
+        425
       ],
       "flags": {},
-      "order": 3,
+      "order": 2,
       "mode": 0,
       "inputs": [
         {
           "name": "text",
           "type": "STRING",
-          "link": 15
+          "link": 19
         }
       ],
       "outputs": [
@@ -167,31 +141,53 @@
         "Node name for S&R": "SaveText"
       },
       "widgets_values": [
-        "Text/GPT",
+        "Text/GPT_video_prompt",
         "txt"
-      ]
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Text/GPT_video_prompt",
+        "format": "txt"
+      }
+    },
+    {
+      "id": 50,
+      "type": "MarkdownNote",
+      "pos": [
+        0,
+        300
+      ],
+      "size": [
+        330,
+        215
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "## From idea to video prompt\nReplace the short idea above, then run the workflow. Copy the result into a text-to-video node. To change the duration or style, edit the system prompt in the advanced settings."
+      ],
+      "widgets_values_named": {
+        "text": "## From idea to video prompt\nReplace the short idea above, then run the workflow. Copy the result into a text-to-video node. To change the duration or style, edit the system prompt in the advanced settings."
+      },
+      "color": "#222",
+      "bgcolor": "#000"
     }
   ],
   "links": [
     [
-      3,
-      4,
+      17,
+      21,
       0,
-      3,
-      2,
-      "OPENAI_CHAT_CONFIG"
+      20,
+      1,
+      "STRING"
     ],
     [
-      4,
-      5,
-      0,
-      3,
-      0,
-      "IMAGE"
-    ],
-    [
-      15,
-      3,
+      19,
+      20,
       0,
       19,
       0,
@@ -202,13 +198,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.5088635018188082,
+      "scale": 0.83,
       "offset": [
-        7170.8099540117355,
-        -1440.4334910413975
+        95,
+        110
       ]
     },
-    "frontendVersion": "1.48.3",
+    "frontendVersion": "1.59.10",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,

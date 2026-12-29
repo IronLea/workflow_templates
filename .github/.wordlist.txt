@@ -1,12 +1,27 @@
 # Custom dictionary for ComfyUI workflow templates
+bas
+CNC
 ComfyUI
 ComfyUI's
 Comfy
 comfyui
 comfyanonymous
+creatify
 flac
+Jev
+jev
+luminance
+MF
+STL
+ramen
+toolset
+Toolset
+TypeSafe
+typesafe
+viewport
 webp
 WEBP
+WebP
 katana
 png
 jpeg
@@ -167,6 +182,9 @@ UI
 mediafiles
 videogen
 imagegen
+imagesr
+imageSR
+buddha
 audiogen
 quantized
 quantization
@@ -266,6 +284,7 @@ LongCat
 Lumina
 MelBandRoFormer
 Modelscope
+ModelScope
 Moonvalley
 Nano
 NetaYumev
@@ -461,6 +480,7 @@ vace
 vec
 vl
 wav
+whitespace
 wholebody
 xgen
 xl
@@ -1049,3 +1069,298 @@ gcd
 # PR #1301 — input filename and note term reported by aspell
 redhair
 BBox
+
+# PR #1313 - term reported by aspell (SSML tags in the ElevenLabs speech templates, added in #1307)
+SSML
+
+# PR #1321 - provider and model name reported by aspell (Higgsfield Genjutsu template)
+Higgsfield
+Higgsfield's
+higgsfield
+Genjutsu
+genjutsu
+
+# PR #1326 - terms reported by aspell (RTX Video Enhance template: name and io filename)
+rtx
+nvidia
+exr
+
+# PR #1358 — MOSS-Image workflow notes (British spelling & upsampler node term)
+quantised
+upsampler
+
+# PR #1328 - terms reported by aspell (LTX-2.5 DFR image-to-video: template name and workflow notes)
+dfr
+DFR
+ManualSigmas
+LTX's
+
+# terms reported by the local sync:templates spellcheck step (pre-existing index.json text)
+AIGC
+CJK
+CMYK
+DINOv
+Hunyuan's
+LineArt
+MOV
+Meta's
+NormalCrafter
+Nvidia's
+Pruna's
+SDR
+VAEs
+ViT
+audiobooks
+biomechanics
+cinemagraphs
+decluttering
+deployable
+explainers
+filmic
+infographic
+photobombs
+previsualization
+previz
+remesh
+restaging
+selectable
+vectorizing
+voxel
+xAI's
+vis
+Muon
+OpenMOSS
+ModelSamplingSD
+SLG
+sde
+overblow
+ZH
+Fal
+Comfy's
+queueing
+SaveText
+ominiref
+omniref
+OmniRef
+FastVideo's
+PDD
+datacenter
+MiniMaxH
+SigmaShift
+AWQ
+VGL
+blockout
+concepting
+retopology
+untextured
+fibo
+Fibo
+VEED
+veed
+
+# Mirelo SFX / VEED terms (brand, audio units and input asset filenames, not typos)
+Mirelo
+mirelo
+Lipsync
+lipsync
+sfx
+LUFS
+dBTP
+VO
+swimcap
+onknight
+vectorizer
+photoshoot
+tryon
+afro
+pe
+lanczos
+forceInput
+toolkit's
+autogrow
+rehosted
+
+# Patina partner templates (local; PN-463 / PN-1930)
+Patina
+patina
+
+# Patina partner templates - PBR map terms reported by aspell
+basecolor
+metalness
+Metalness
+tileable
+pavers
+img2img
+pbr
+downscaled
+lastP
+pika
+popart
+
+# 0.11.101 template terms (asset filenames, Gaussian splat nodes)
+lowres
+swiss
+gaussians
+SplatToMesh
+Org's
+
+# 0.11.102 template copy (Pika H3 Flex, Meshy, Ideogram vectorize)
+Pika
+Pika's
+TextEncodeFibo
+lookbooks
+reshoot
+retopologizing
+vectorize
+
+# 0.11.103 template copy (Gemini Omni 1.2, GPT Image 2.6, Pruna upscale)
+centroid
+diegetic
+MiB
+RelayVSR
+foley
+photoreal
+expander
+macaron
+invariants
+relayvsr
+LUT
+lut
+HDR
+AlphaGen
+sdr
+darask
+
+# 0.11.109 template copy (Seedance 2.5 Flash, WeVisOne-VL)
+WeVisOne
+wevisone
+
+# 0.11.111 template copy (Kling 4.0 long image)
+webpage
+Webpage
+ecommerce
+onboarding
+Reroll
+# PR #1438 - CRT (cathode-ray tube) in retro_crt_room.png
+crt
+tiefling
+UltraTex
+ultratex
+DAdvanced
+fbx
+SIGGRAPH
+UVs
+texels
+Akatz
+ConvRot
+SenseNova
+UltraTextBench
+MOPD
+explainer
+sensenova
+SenseNova-U1
+# Creatify Aurora 2.0 (brand name and model name, not typos)
+Creatify
+hexapod
+octopod
+Retarget
+USDZ
+ukiyoe
+# Seed Audio 1.5 templates (subtitle file format and vendor product name)
+SRT
+# Sand.ai (vendor name in the MAGI-2 descriptions) — possessive form flagged by aspell
+ai's
+
+# ByteDance OmniHuman 2.0 (vendor model name; aspell flags both casings)
+OmniHuman
+omnihuman
+
+# Seedance 2.5 blockout template (subway_pov_woman.png demo input; aspell flags the acronym)
+pov
+
+# BiRefNet v2 template (benchmark dataset names and metric abbreviation flagged by aspell)
+DUTS
+HRSOD
+UHRSD
+CAMO
+maxF
+
+# Alibaba HappyWan (partner video model; vendor spelling + the hw_ asset prefixes)
+HappyWan
+happywan
+hw
+
+# Nano Banana 3 (unreleased partner model; notes mention the EAP programme and PNG layers)
+EAP
+PNGs
+
+# Ideogram 4.6 note terms
+Snapback
+standfirst
+FastPAN2
+fastpan
+# FLUX 3.1 Video input asset name
+cityscape
+DCC
+FastPAN
+kerned
+snapback
+
+# ACE Music Flash note mentions the YAML plan format
+YAML
+samurai
+streetlamp
+streetlamps
+unlit
+
+# PixVerse V7 tea-room prompt
+celadon
+
+# Hi3D 3.0 node names and note wording
+Multicolor
+multicolor
+remeshing
+Viggle
+viggle
+USD
+playblast
+fal
+minotaur
+sRGB
+
+# SenseNova U1.6 t2i note
+oversaturate
+
+# MJM airt template optional LoRA filename
+mjmclrsmr
+
+# Quiver Arrow 2.5 SVG workflows and sample assets
+monstera
+Vectorizes
+viewBox
+
+# Rodin 3D Smart Low-Poly template
+polygen
+PolyGen
+
+# Wan ID-V2V, sample assets, file formats and MOSS poster text
+idv
+strelitzia
+webm
+JPGs
+FORMA
+
+# Creatify Boreal-H3 titles (lowercase entry accepts the capitalized form in "Boreal-H3")
+boreal
+
+# Pika Soundtrack note: layered ambience description
+wingbeats
+
+# Muse Video 2.0 sample prompt and SVG template copy
+floatplane
+SVGs
+
+# Topaz Hyperion and HDR standards
+hyperion
+BT
+PQ

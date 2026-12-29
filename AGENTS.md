@@ -1,9 +1,76 @@
 # AGENTS.md
 
+## Template contributions
+
+### Check confidentiality first
+
+For an unreleased model, treat its details and files as confidential if **any** of these apply.
+
+- The ComfyUI core node does not yet support the model.
+- There is no public core PR adding support.
+- The core PR is in a private repository.
+
+A public PR alone does not lift an embargo. Keep identifying details out of public
+branches, commits, PRs and previews. Follow [confidential releases](README.md#confidential-releases).
+Use [private handoff](.claude/skills/handing-off-private-releases/SKILL.md) only for
+templates delivered via pip. When CCC supplies the templates, keep embargoed work
+local until clearance. Do not push, transfer a bundle or upload a draft.
+
+### Prepare locally and get human review
+
+1. Check the active branch, local edits, index and open PRs before making public
+   template changes. Use [managing-templates](.claude/skills/managing-templates/SKILL.md)
+   for registration and covers, [editing-workflow-json](.claude/skills/editing-workflow-json/SKILL.md)
+   for graph changes and [managing-translations](.claude/skills/managing-translations/SKILL.md)
+   for localized copy. See the [skill directory](README.md#repository-skills) for other tasks.
+2. Preserve existing filenames and template IDs. To change display wording, edit
+   titles and translations. For an intentional rename, [check downstream references](README.md#before-renaming-anything)
+   in docs, Hugging Face model cards, model loaders and sample URLs before coordinating
+   the migration.
+3. Compare the cover with a real output. Prefer visual WebP covers for music and
+   include a playable sample. When documenting the picker, capture the current
+   frontend with an active template and verify that the illustrated output matches.
+4. Run `python scripts/validate/validate_templates.py` and `python scripts/validate/validate_thumbnails.py`.
+   Check bundle assignments with `python scripts/sync/sync_bundles.py --check-only`.
+   Show the diff, preview, test results and unverified steps for [human review](README.md#human-review-before-pushing).
+   Have the contributor verify changed graphs in ComfyUI before submitting.
+5. After confirmation, open the PR against `main` with reproduction steps and a
+   sample output. The maintainer reviews the submitted commit separately on GitHub.
+
+For blueprints, [check the target](README.md#adding-new-blueprints). Local built-ins
+belong in ComfyUI core. This repository packages the Cloud set. Follow
+[importing-subgraphs](.claude/skills/importing-subgraphs/SKILL.md) for generated
+blueprint files. Cloud loads the JSON without a cover. Leave the root version
+unchanged for ordinary blueprint changes.
+
+### Comfy Content Catalog (CCC)
+
+- Follow [ccc-sync](.claude/skills/ccc-sync/SKILL.md) and the [sync guide](scripts/ccc/README.md).
+  Preview changes first. The Actions secret `LIN_COMFY_API_KEY` attributes automated
+  CCC saves to Lin. Local commands use `CCC_API_KEY`. Keep keys out of prompts, diffs and logs.
+- Offline checks do not write drafts. Request `sync-to-ccc` only for an authorized
+  same-repository PR to `main`. Both author and labeler must be repository admins
+  or public Comfy-Org members. Normally a human with push access other than the
+  author must approve the current commit. See [eligibility and exceptions](scripts/ccc/README.md#sync-a-pull-request).
+  Refer fork PRs to a maintainer for manual sync.
+- Only the top-level UID in `template-map.json` is writable. Keep
+  `same_name_records` for review only. Never import, update or automatically
+  delete those secondary records.
+- Inspect the draft and PR writeback after a run. Sync skips graph conflicts by default.
+  Report the UID, reason and previous vs observed UI/API hashes from `synced`
+  and `conflict` in `scripts/ccc/template-map.json`
+  or the local `--report`. Ask a human to download the
+  [remote JSON outside the worktree](scripts/ccc/README.md#review-a-graph-conflict).
+  Preserve local edits and the remote draft. Show the differences and wait for
+  human review before applying any changes. Skipped hashes record observations only.
+  Import missing workflows by UID on a separate branch without the outbound label.
+  Publishing in CCC and releasing a package require separate authorization.
+
 ## Build & Run Commands
-- `npm run sync` — Sync template bundles (run after editing templates/ or bundles.json)
+- `python scripts/sync/sync_bundles.py --check-only` — Check ordinary template and bundle changes without writing package files
+- `npm run sync` — Regenerate template bundles for release preparation or explicit package tests
 - `npm run sync:templates` / `npm run i18n` — Hub i18n: `index.json` → `index.{locale}.json` (NOT MCP)
-- `npm run sync:bundles` — Regenerate manifest and copy assets to packages
+- `npm run sync:bundles` — Regenerate manifest and copy assets to packages (release/version-bump; not required on template-only contributor PRs)
 - `npm run mcp` — Sync `index.json` → `index.mcp.json` (MCP tool index)
 - `npm run mcp:check` — MCP sync dry-run
 - `npm run mcp:ai` — AI English descriptions for stale MCP templates
@@ -11,6 +78,7 @@
 - `npm run validate:templates` — Validate template JSON files
 - `npm run validate:manifests` — Validate package manifests
 - `npm run validate:comfyui-nodes` — Compare templates to ComfyUI node baseline (local: live `/object_info`)
+- `npm run validate:widget-types` — Fail on widget values stored with the wrong JSON type, e.g. `"1536"` for an INT (local: live `/object_info`)
 - `python scripts/sync/sync_bundles.py` — Same as `npm run sync:bundles`
 - `python scripts/sync/sync_is_app.py` — Write `isApp` into `index.json` from each workflow's `extra.linearMode` (`--dry-run` to report, `--check` for the CI gate)
 - `python scripts/validate/validate_templates.py` — Same as `npm run validate:templates`
@@ -21,6 +89,8 @@
 **MCP index pipeline:** see skill `.claude/skills/managing-mcp-index/SKILL.md` and `scripts/mcp/docs/MCP_AI_ENHANCEMENT.md`. Do not confuse with hub i18n (`i18n`) or site AI (`site/scripts/generate-ai.ts`).
 
 **Frozen legacy media bundles:** see [`scripts/docs/frozen_bundles.md`](scripts/docs/frozen_bundles.md) (policy, inventory, CI reminders, publishing).
+
+**BFL product names:** FLUX 3 uses a space (`FLUX 3 Image`, `FLUX 3 Image Klein`, `FLUX 3 Video`); FLUX.2 uses a dot (`FLUX.2`, `FLUX.2 Max`, `FLUX.2 Klein`). See `.claude/skills/managing-templates/SKILL.md` (Black Forest Labs product names).
 
 ## Archiving templates
 
@@ -55,6 +125,7 @@ Root `scripts/` is organized by role:
 
 | Directory | Put here | Examples |
 |-----------|----------|----------|
+| `scripts/ccc/` | CCC draft sync and import | `ccc_sync.py`, `pr_sync.py` |
 | `scripts/sync/` | Sync / generate data | `sync_data.py`, `sync_bundles.py` |
 | `scripts/mcp/` | MCP index pipeline | `sync_index.py`, `enhance_descriptions.py` |
 | `scripts/validate/` | Validation & analysis (CI) | `validate_templates.py`, `check_links.py`, `analyze_models.py` |
@@ -130,6 +201,7 @@ For full site-specific instructions, see `site/AGENTS.md`.
 - **Templates**: JSON workflow files with embedded model metadata. Thumbnails named `{template}-1.webp`
 - **Naming**: snake_case for Python/templates
 - Bump root `pyproject.toml` version only when intentionally releasing to PyPI (`release` label). Template-only / archive PRs usually leave the root version unchanged.
+- Do not require contributors to regenerate `packages/core/.../manifest.json` on template-only PRs. CI syncs and validates that file on version-bump/release (and again in `publish.yml` before PyPI).
 
 ### Vue 3 & Astro Standards (site/)
 - All Vue components use `<script setup lang="ts">` with Composition API only — no Options API, no mixins

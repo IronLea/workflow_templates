@@ -12,8 +12,10 @@ Python maintenance scripts for ComfyUI workflow templates (packages, CI, i18n).
 | Sync blueprints | `python scripts/sync/sync_blueprints.py` |
 | Sync App Mode flag | `python scripts/sync/sync_is_app.py` (`--dry-run`, `--check`) |
 | Validate templates | `python scripts/validate/validate_templates.py` |
+| Audit new ComfyUI node IDs against main, open template PRs and local workflows | `python scripts/validate/node_template_coverage.py --comfyui-dir ../ComfyUI --days 30` (requires authenticated gh and full ComfyUI history, writes `scripts/.output/coverage/nodes.{md,json}`) |
 | Validate manifests | `python scripts/validate/validate_manifests.py` |
 | ComfyUI node compatibility | `npm run validate:comfyui-nodes` |
+| Widget value types (needs running ComfyUI) | `npm run validate:widget-types` |
 | Maintainer smoke check | `./scripts/maintenance/check_templates.sh` |
 
 ## Directory layout
@@ -58,12 +60,14 @@ Also runs workflow I/O extraction via `generate_workflow_io.py` before locale sy
 
 | Workflow | Scripts |
 |----------|---------|
-| `validate-templates.yml` | `validate/validate_templates.py`, `validate/validate_thumbnails.py`, `lib/locale_index_files.py` |
-| `validate-manifests.yml` | `sync/sync_bundles.py`, `sync/sync_blueprints.py`, `validate/validate_manifests.py`, `validate/list_pip_excluded.py` |
-| `validate-blueprints.yml` | `validate/validate_blueprints.py`, `blueprints/import_blueprints.py`, `sync/sync_blueprints.py` |
+| `validate-templates.yml` | `validate/validate_templates.py`, `validate/test_validate_templates.py`, `validate/validate_thumbnails.py`, `lib/locale_index_files.py` |
+| `validate-manifests.yml` | `validate/validate_manifests.py`, `validate/list_pip_excluded.py` (SHA/orphan checks only on version-bump/release; always checks `bundles.json` membership) |
+| `validate-blueprints.yml` | `validate/validate_blueprints.py`, `validate/slot_index.py`, `blueprints/import_blueprints.py`, `sync/sync_blueprints.py` |
 | `link-checker.yml` | `validate/check_links.py`, `data/whitelist.json` |
 | `model-analysis.yml` | `validate/analyze_models.py`, `data/whitelist.json` |
-| `report-comfyui-node-compat.yml` | `comfyui_node_compat/check.py` (static scan; PR comment only) |
+| `validate-template-notes.yml` | `validate/validate_template_notes.py` checks changed workflows. New workflows loading models require a model note. Add **`full-scan`** for a library-wide PR report with suggested fixes. Each push or reopen refreshes the report while the label remains. The **`release`** label also includes notes in the release scan and can publish packages on merge. |
+| `validate-widget-types.yml` | `validate/check_widget_types.py` (live ComfyUI `master` `/object_info`: PRs fail on changed templates via `--blocking-files`; label **`full-scan`** for library-wide slot failure; push/manual fail coercible types only, slot drift warnings — #1387-class) |
+| `report-comfyui-node-compat.yml` | `comfyui_node_compat/check.py --static-scan` (deprecated baseline; PR comment only — **does not** check widget slots) |
 | `check_input_assets.yml`, `generate-upload-json.yml` | `validate/check_input_assets.py` |
 | `sync-custom-nodes.yml` | `sync/sync_custom_nodes.py` |
 | `sync-template-index.yml` | `sync/sync_data.py --index-only` (locale field sync; does not rewrite `usage`) |
@@ -126,6 +130,8 @@ Reports are written to repo root (gitignored):
 
 ### CI / static scan (no server, no torch)
 
+> **Static CI ≠ slot check.** `--static-scan` (used by `report-comfyui-node-compat.yml`) only reports deprecated nodes and **skips** `widget_slot_mismatch` / `invalid_widget_value`. Runtime `/object_info` is required for those — `validate-widget-types.yml` starts ComfyUI and runs `check_widget_types.py --object-info`. On ordinary pull requests, unchanged workflows are skipped; `--blocking-files` lists changed workflows that fail the job (slot and coercible type findings). Add the **`full-scan`** PR label to fail on slot/schema drift library-wide while keeping coercible mismatches PR-scoped (the workflow listens for `labeled` / `unlabeled` so the label retriggers CI without a new push). Push to `main` and manual runs omit `--blocking-files`: coercible type mismatches fail, slot/schema drift is reported as warnings until the backlog is cleared. Locally, compat `check.py --object-info-json` covers the full compat report (different CLI flag from the widget-types checker).
+
 Clones `Comfy-Org/ComfyUI` and AST-scans Python sources. Faster and dependency-free, but only reports **deprecated nodes** (skips missing-node / combo noise from incomplete static parsing). Deprecation is detected from V3 `is_deprecated=True` (Schema kwarg or class attribute) as well as legacy display names containing `DEPRECATED`:
 
 ```bash
@@ -168,6 +174,7 @@ Log and PR reports group findings by priority:
 | `--comfyui-dir PATH` | ComfyUI checkout for static scan |
 | `--object-info-url URL` | Override live endpoint (default `http://127.0.0.1:8188/object_info`) |
 | `--object-info-json PATH` | Debug with a saved `/object_info` JSON |
+| `--blocking-files PATH` | Only fail on errors in listed workflow paths (PR-scoped CI; empty file → exit 0) |
 | `--strict-unknown` | Warn on unknown non-core custom nodes |
 | `--no-log-file` | Skip writing log files (CI default) |
 | `--no-fail` | Exit 0 even when errors are found |

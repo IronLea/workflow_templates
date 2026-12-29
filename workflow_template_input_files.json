@@ -93,7 +93,7 @@
     {
       "file_path": "input/3d_hunyuan3d-v2.1_input_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/3d_hunyuan3d-v2.1_input_image.png",
-      "display_name": "Input Image for HY 3D 2.1",
+      "display_name": "Input Image for HY 3D 2.1: Single View to Model",
       "tags": [
         "input",
         "image"
@@ -184,6 +184,26 @@
       "file_path": "input/3d_hunyuan3d_multiview_to_model_turbo_right_view.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/3d_hunyuan3d_multiview_to_model_turbo_right_view.png",
       "display_name": "Right View for HY 3D 2.0 MV Turbo",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/3d_seed3d_3_0_image_to_mesh_input_image.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/3d_seed3d_3_0_image_to_mesh_input_image.png",
+      "display_name": "Input Image for Seed3D 3.0: Image to Mesh",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/3d_seed3d_3_0_image_to_model_input_image.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/3d_seed3d_3_0_image_to_model_input_image.png",
+      "display_name": "Input Image for Seed3D 3.0: Image to 3D",
       "tags": [
         "input",
         "image"
@@ -301,9 +321,29 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/RTX5090_graphics_card.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/RTX5090_graphics_card.mp4",
+      "display_name": "RTX5090_graphics_card.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/Urban_Fashion.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/Urban_Fashion.png",
       "display_name": "Urban_Fashion.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/abstract_3d_toy_van_game_asset.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/abstract_3d_toy_van_game_asset.png",
+      "display_name": "abstract_3d_toy_van_game_asset.png",
       "tags": [
         "input",
         "image"
@@ -321,6 +361,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/academic-svg.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/academic-svg.png",
+      "display_name": "academic-svg.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/ad_video_demo.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ad_video_demo.mp4",
       "display_name": "ad_video_demo.mp4",
@@ -331,9 +381,39 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/alien_canyon_fog_plate.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/alien_canyon_fog_plate.png",
+      "display_name": "alien_canyon_fog_plate.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/alien_mothership_foggy_megacity.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/alien_mothership_foggy_megacity.png",
       "display_name": "alien_mothership_foggy_megacity.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/alien_predator_storyboard.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/alien_predator_storyboard.png",
+      "display_name": "alien_predator_storyboard.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/alien_scout_character_sheet.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/alien_scout_character_sheet.png",
+      "display_name": "alien_scout_character_sheet.png",
       "tags": [
         "input",
         "image"
@@ -551,6 +631,56 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/api_bytedance_seedance2_5_flash_i2v_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_bytedance_seedance2_5_flash_i2v_input.png",
+      "display_name": "Input for Seedance 2.5 Flash: Image to Video",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_bytedance_seedance2_5_flash_r2v_input_image_1.jpeg",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_bytedance_seedance2_5_flash_r2v_input_image_1.jpeg",
+      "display_name": "Input Image 1 for Seedance 2.5 Flash: Reference to Video",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/api_bytedance_seedance2_5_flash_r2v_input_image_2.jpeg",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_bytedance_seedance2_5_flash_r2v_input_image_2.jpeg",
+      "display_name": "Input Image 2 for Seedance 2.5 Flash: Reference to Video",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/api_bytedance_seedance2_5_flash_r2v_input_image_3.jpeg",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_bytedance_seedance2_5_flash_r2v_input_image_3.jpeg",
+      "display_name": "Input Image 3 for Seedance 2.5 Flash: Reference to Video",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/api_bytedance_seedream_5_5_image_edit_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_bytedance_seedream_5_5_image_edit_input.png",
+      "display_name": "Input for Seedream 5.5: Image Edit",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/api_elevenlabs_speech_to_speech.mp3",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_elevenlabs_speech_to_speech.mp3",
       "display_name": "Audio for ElevenLabs: Speech to Speech",
@@ -573,7 +703,7 @@
     {
       "file_path": "input/api_flux2_input_image_1.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_flux2_input_image_1.png",
-      "display_name": "Input Image 1 for Flux.2 Pro",
+      "display_name": "Input Image 1 for FLUX.2 Pro",
       "tags": [
         "input",
         "image"
@@ -583,7 +713,7 @@
     {
       "file_path": "input/api_flux2_input_image_2.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_flux2_input_image_2.png",
-      "display_name": "Input Image 2 for Flux.2 Pro",
+      "display_name": "Input Image 2 for FLUX.2 Pro",
       "tags": [
         "input",
         "image"
@@ -593,7 +723,7 @@
     {
       "file_path": "input/api_flux2_input_image_3.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_flux2_input_image_3.png",
-      "display_name": "Input Image 3 for Flux.2 Pro",
+      "display_name": "Input Image 3 for FLUX.2 Pro",
       "tags": [
         "input",
         "image"
@@ -603,7 +733,7 @@
     {
       "file_path": "input/api_flux2_input_image_4.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_flux2_input_image_4.png",
-      "display_name": "Input Image 4 for Flux.2 Pro",
+      "display_name": "Input Image 4 for FLUX.2 Pro",
       "tags": [
         "input",
         "image"
@@ -614,6 +744,56 @@
       "file_path": "input/api_from_photo_2_miniature_input_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_from_photo_2_miniature_input_image.png",
       "display_name": "Input Image for Photo to Blueprint to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_google_gemini_omni_flash_1_2_edit_input.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_google_gemini_omni_flash_1_2_edit_input.mp4",
+      "display_name": "Input for Gemini Omni 1.2 Flash: Video Edit",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/api_google_gemini_omni_flash_1_2_extend_input.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_google_gemini_omni_flash_1_2_extend_input.mp4",
+      "display_name": "Input for Video Extend: Gemini Omni 1.2 Flash",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/api_google_gemini_omni_flash_1_2_i2v_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_google_gemini_omni_flash_1_2_i2v_input.png",
+      "display_name": "Input for Gemini Omni 1.2 Flash: Image to Video",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_google_gemini_omni_flash_1_2_r2v_input_1.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_google_gemini_omni_flash_1_2_r2v_input_1.png",
+      "display_name": "Input 1 for Gemini Omni 1.2 Flash: Reference to Video",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_google_gemini_omni_flash_1_2_r2v_input_2.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_google_gemini_omni_flash_1_2_r2v_input_2.png",
+      "display_name": "Input 2 for Gemini Omni 1.2 Flash: Reference to Video",
       "tags": [
         "input",
         "image"
@@ -634,6 +814,56 @@
       "file_path": "input/api_hailuo_minimax_video_first_frame.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_hailuo_minimax_video_first_frame.png",
       "display_name": "api_hailuo_minimax_video_first_frame.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_hunyuan3d_3_6_image_to_model_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_hunyuan3d_3_6_image_to_model_input.png",
+      "display_name": "Input for Hy3D 3.6: Image to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_hunyuan3d_3_6_multiview_to_model_back.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_hunyuan3d_3_6_multiview_to_model_back.png",
+      "display_name": "Back for Hy3D 3.6: Multiview to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_hunyuan3d_3_6_multiview_to_model_front.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_hunyuan3d_3_6_multiview_to_model_front.png",
+      "display_name": "Front for Hy3D 3.6: Multiview to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_hunyuan3d_3_6_multiview_to_model_left.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_hunyuan3d_3_6_multiview_to_model_left.png",
+      "display_name": "Left for Hy3D 3.6: Multiview to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_hunyuan3d_3_6_multiview_to_model_right.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_hunyuan3d_3_6_multiview_to_model_right.png",
+      "display_name": "Right for Hy3D 3.6: Multiview to Model",
       "tags": [
         "input",
         "image"
@@ -713,7 +943,7 @@
     {
       "file_path": "input/api_luma_i2v_input_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_luma_i2v_input_image.png",
-      "display_name": "Input Image for Luma: Image to Video",
+      "display_name": "api_luma_i2v_input_image.png",
       "tags": [
         "input",
         "image"
@@ -744,6 +974,86 @@
       "file_path": "input/api_luma_photon_i2i_ref_image_2.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_luma_photon_i2i_ref_image_2.png",
       "display_name": "Ref Image 2 for Luma Photon: Image to Image",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_meshy7_5_mi2m_crab_back.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_meshy7_5_mi2m_crab_back.png",
+      "display_name": "api_meshy7_5_mi2m_crab_back.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_meshy7_5_mi2m_crab_front.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_meshy7_5_mi2m_crab_front.png",
+      "display_name": "api_meshy7_5_mi2m_crab_front.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_meshy7_5_mi2m_crab_side.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_meshy7_5_mi2m_crab_side.png",
+      "display_name": "api_meshy7_5_mi2m_crab_side.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_meshy_t2_5_smart_topology_i2m_example.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_meshy_t2_5_smart_topology_i2m_example.png",
+      "display_name": "Example for Meshy T2.5: Image to Model (Smart Topology)",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_minimax_h3_max_camera_control_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_minimax_h3_max_camera_control_input.png",
+      "display_name": "Input for Camera Control: MiniMax H3 Max",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_minimax_h3_max_camera_control_music.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_minimax_h3_max_camera_control_music.mp3",
+      "display_name": "Music for Camera Control: MiniMax H3 Max",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/api_minimax_h3_max_lipsync_audio.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_minimax_h3_max_lipsync_audio.mp3",
+      "display_name": "Audio for Lip Sync: MiniMax H3 Max",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/api_minimax_h3_max_lipsync_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_minimax_h3_max_lipsync_input.png",
+      "display_name": "Input for Lip Sync: MiniMax H3 Max",
       "tags": [
         "input",
         "image"
@@ -804,6 +1114,16 @@
       "file_path": "input/api_openai_dall_e_2_inpaint_input_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_openai_dall_e_2_inpaint_input_image.png",
       "display_name": "api_openai_dall_e_2_inpaint_input_image.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_openai_gpt_image_26_sunburst_image_edit_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_openai_gpt_image_26_sunburst_image_edit_input.png",
+      "display_name": "Input for GPT Image 2.6 Sunburst: Image Edit",
       "tags": [
         "input",
         "image"
@@ -889,6 +1209,56 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_pruna_p_video_2_pro_avatar_input_female_warrior.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_pruna_p_video_2_pro_avatar_input_female_warrior.png",
+      "display_name": "Input Female Warrior for Pruna P-Video-2 Pro Avatar: Portrait to Talking Video",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_pruna_p_video_2_pro_reference_input_1_giant_robot.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_pruna_p_video_2_pro_reference_input_1_giant_robot.png",
+      "display_name": "Input 1 Giant Robot for Pruna P-Video-2 Pro Reference: Put a Subject in Another World",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_pruna_p_video_2_pro_reference_input_2_porter_boy.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_pruna_p_video_2_pro_reference_input_2_porter_boy.png",
+      "display_name": "Input 2 Porter Boy for Pruna P-Video-2 Pro Reference: Put a Subject in Another World",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_pruna_p_video_2_pro_reference_input_3_forest_climb_face.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_pruna_p_video_2_pro_reference_input_3_forest_climb_face.png",
+      "display_name": "Input 3 Forest Climb Face for Pruna P-Video-2 Pro Reference: Put a Subject in Another World",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_pruna_p_video_upscale_input_480p.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_pruna_p_video_upscale_input_480p.mp4",
+      "display_name": "Input 480P for Video Upscale: Pruna P-Video",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/api_rodin_gen2_input_image.png",
@@ -998,7 +1368,7 @@
         "input",
         "audio"
       ],
-      "mime_type": "audio/x-wav"
+      "mime_type": "audio/wav"
     },
     {
       "file_path": "input/api_stability_ai_audio_to_audio_input_audio.mp3",
@@ -1043,7 +1413,7 @@
     {
       "file_path": "input/api_topaz_video_enhance_input_video.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_topaz_video_enhance_input_video.mp4",
-      "display_name": "Input Video for Video Upscale: Topaz Astra Fast",
+      "display_name": "Input Video for Video Upscale: Topaz Starlight Fast 3 (Portraits)",
       "tags": [
         "input",
         "video"
@@ -1051,9 +1421,59 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/api_tripo3_5_image_to_model_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo3_5_image_to_model_input.png",
+      "display_name": "Input for Tripo H3.5: Image to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_tripo3_5_multiview_to_model_back.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo3_5_multiview_to_model_back.png",
+      "display_name": "Back for Tripo H3.5: Multiview to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_tripo3_5_multiview_to_model_front.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo3_5_multiview_to_model_front.png",
+      "display_name": "Front for Tripo H3.5: Multiview to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_tripo3_5_multiview_to_model_left.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo3_5_multiview_to_model_left.png",
+      "display_name": "Left for Tripo H3.5: Multiview to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/api_tripo3_5_multiview_to_model_right.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo3_5_multiview_to_model_right.png",
+      "display_name": "Right for Tripo H3.5: Multiview to Model",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/api_tripo_image_to_model_input_image.jpg",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo_image_to_model_input_image.jpg",
-      "display_name": "Input Image for Tripo: Image to Model",
+      "display_name": "Input Image for Tripo 2.5: Image to Model",
       "tags": [
         "input",
         "image"
@@ -1063,7 +1483,7 @@
     {
       "file_path": "input/api_tripo_multiview_to_model_back_image.jpg",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo_multiview_to_model_back_image.jpg",
-      "display_name": "Back Image for Tripo: Multiview to Model",
+      "display_name": "Back Image for Tripo 2.5: Multiview to Model",
       "tags": [
         "input",
         "image"
@@ -1073,12 +1493,22 @@
     {
       "file_path": "input/api_tripo_multiview_to_model_front_image.jpg",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_tripo_multiview_to_model_front_image.jpg",
-      "display_name": "Front Image for Tripo: Multiview to Model",
+      "display_name": "Front Image for Tripo 2.5: Multiview to Model",
       "tags": [
         "input",
         "image"
       ],
       "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/api_veed_dubbing_input_video.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/api_veed_dubbing_input_video.mp4",
+      "display_name": "Input Video for VEED Dubbing: Video Translation",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/api_veo2_i2v_input_image.png",
@@ -1181,6 +1611,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/architectural_rendering_modern.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/architectural_rendering_modern.png",
+      "display_name": "architectural_rendering_modern.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/armored_warrior.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/armored_warrior.mp4",
       "display_name": "armored_warrior.mp4",
@@ -1231,9 +1671,39 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/astronaut_sheet.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/astronaut_sheet.png",
+      "display_name": "astronaut_sheet.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/auburn_afro_payphone_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/auburn_afro_payphone_portrait.png",
+      "display_name": "auburn_afro_payphone_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/audio_ace_step_1_m2m_editing_input_audio.mp3",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/audio_ace_step_1_m2m_editing_input_audio.mp3",
       "display_name": "Input Audio for ACE Step v1 M2M Editing",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/audio_see_beyond_the_light.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/audio_see_beyond_the_light.mp3",
+      "display_name": "audio_see_beyond_the_light.mp3",
       "tags": [
         "input",
         "audio"
@@ -1261,9 +1731,39 @@
       "mime_type": "audio/mpeg"
     },
     {
+      "file_path": "input/avatar6_narration.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/avatar6_narration.mp3",
+      "display_name": "avatar6_narration.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/avatar6_voice_sample.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/avatar6_voice_sample.mp3",
+      "display_name": "avatar6_voice_sample.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
       "file_path": "input/baby_otter.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/baby_otter.png",
       "display_name": "baby_otter.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/ballet_dancer_photography_minimalist_architecture.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ballet_dancer_photography_minimalist_architecture.png",
+      "display_name": "ballet_dancer_photography_minimalist_architecture.png",
       "tags": [
         "input",
         "image"
@@ -1301,9 +1801,39 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/black_fashion_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/black_fashion_portrait.png",
+      "display_name": "black_fashion_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/blue_dancer.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/blue_dancer.png",
       "display_name": "blue_dancer.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/blue_glow_visors_video.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/blue_glow_visors_video.mp4",
+      "display_name": "blue_glow_visors_video.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/blue_gold_macaw.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/blue_gold_macaw.png",
+      "display_name": "blue_gold_macaw.png",
       "tags": [
         "input",
         "image"
@@ -1391,6 +1921,36 @@
       "mime_type": "image/jpeg"
     },
     {
+      "file_path": "input/boreal_keeper.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/boreal_keeper.png",
+      "display_name": "boreal_keeper.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/boreal_lens.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/boreal_lens.png",
+      "display_name": "boreal_lens.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/boreal_riviera.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/boreal_riviera.png",
+      "display_name": "boreal_riviera.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/boxing.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/boxing.png",
       "display_name": "boxing.png",
@@ -1411,6 +1971,66 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/breeze_tts2_tts_clone_audio.wav",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/breeze_tts2_tts_clone_audio.wav",
+      "display_name": "Clone Audio for Breeze TTS 2: Text to Speech",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/wav"
+    },
+    {
+      "file_path": "input/bria_guided_person.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/bria_guided_person.png",
+      "display_name": "bria_guided_person.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/bria_holding_person.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/bria_holding_person.png",
+      "display_name": "bria_holding_person.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/bria_holding_product.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/bria_holding_product.png",
+      "display_name": "bria_holding_product.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/bria_tryon_man.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/bria_tryon_man.png",
+      "display_name": "bria_tryon_man.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/bria_tryon_shirt.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/bria_tryon_shirt.png",
+      "display_name": "bria_tryon_shirt.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/brown_moisturizer_bottle.jpg",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/brown_moisturizer_bottle.jpg",
       "display_name": "brown_moisturizer_bottle.jpg",
@@ -1419,6 +2039,16 @@
         "image"
       ],
       "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/brutalist_pavilion_lowres.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/brutalist_pavilion_lowres.png",
+      "display_name": "brutalist_pavilion_lowres.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/bull_robot.png",
@@ -1471,6 +2101,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/capybara_pizza_delivery.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/capybara_pizza_delivery.mp4",
+      "display_name": "capybara_pizza_delivery.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/car_interior_white.jpeg",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/car_interior_white.jpeg",
       "display_name": "car_interior_white.jpeg",
@@ -1491,6 +2131,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/carbon_fibre_controller.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/carbon_fibre_controller.png",
+      "display_name": "carbon_fibre_controller.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/cartier-glasses-1.jpg",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cartier-glasses-1.jpg",
       "display_name": "cartier-glasses-1.jpg",
@@ -1499,6 +2149,16 @@
         "image"
       ],
       "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/cartoon_kid_inventor.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cartoon_kid_inventor.png",
+      "display_name": "cartoon_kid_inventor.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/castle_back_view.png",
@@ -1539,6 +2199,16 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/casual_voice_reference.wav",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/casual_voice_reference.wav",
+      "display_name": "casual_voice_reference.wav",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/wav"
     },
     {
       "file_path": "input/cave_ocean_living_room.png",
@@ -1608,7 +2278,7 @@
         "input",
         "audio"
       ],
-      "mime_type": "audio/x-wav"
+      "mime_type": "audio/wav"
     },
     {
       "file_path": "input/chatterbox_input_target_voice.mp3",
@@ -1644,6 +2314,16 @@
       "file_path": "input/clay_heart_girl.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/clay_heart_girl.png",
       "display_name": "clay_heart_girl.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/clay_man_smiley_sweater.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/clay_man_smiley_sweater.png",
+      "display_name": "clay_man_smiley_sweater.png",
       "tags": [
         "input",
         "image"
@@ -1729,16 +2409,6 @@
         "image"
       ],
       "mime_type": "image/png"
-    },
-    {
-      "file_path": "input/color_spin_flower.mp4",
-      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/color_spin_flower.mp4",
-      "display_name": "color_spin_flower.mp4",
-      "tags": [
-        "input",
-        "video"
-      ],
-      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/comfy_billboard.png",
@@ -2071,6 +2741,16 @@
       "mime_type": "image/jpeg"
     },
     {
+      "file_path": "input/curly_hair_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/curly_hair_portrait.png",
+      "display_name": "curly_hair_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/cyber-katana.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cyber-katana.png",
       "display_name": "cyber-katana.png",
@@ -2111,6 +2791,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/cyber_samurai_chainsaw_lunge_video.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cyber_samurai_chainsaw_lunge_video.mp4",
+      "display_name": "cyber_samurai_chainsaw_lunge_video.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/cybernetic_robot.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cybernetic_robot.png",
       "display_name": "cybernetic_robot.png",
@@ -2124,6 +2814,16 @@
       "file_path": "input/cyberpunk_robot.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cyberpunk_robot.png",
       "display_name": "cyberpunk_robot.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/cyclist_in_rain_night_street.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cyclist_in_rain_night_street.png",
+      "display_name": "cyclist_in_rain_night_street.png",
       "tags": [
         "input",
         "image"
@@ -2221,6 +2921,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/denim_girl_2k.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/denim_girl_2k.png",
+      "display_name": "denim_girl_2k.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/depth_controlnet_input_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/depth_controlnet_input_image.png",
       "display_name": "depth_controlnet_input_image.png",
@@ -2239,6 +2949,26 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/desert_cave_caravan.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/desert_cave_caravan.mp4",
+      "display_name": "desert_cave_caravan.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/desert_highway_encounter.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/desert_highway_encounter.mp4",
+      "display_name": "desert_highway_encounter.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/desert_oasis_backyard.png",
@@ -2324,6 +3054,26 @@
       "file_path": "input/dragon_fruit_cream.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/dragon_fruit_cream.png",
       "display_name": "dragon_fruit_cream.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/dragon_geometry.glb",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/dragon_geometry.glb",
+      "display_name": "dragon_geometry.glb",
+      "tags": [
+        "input",
+        "file"
+      ],
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "file_path": "input/dragon_reference.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/dragon_reference.png",
+      "display_name": "dragon_reference.png",
       "tags": [
         "input",
         "image"
@@ -2441,6 +3191,36 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/fashion_model_orange_beaded_shirt.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/fashion_model_orange_beaded_shirt.png",
+      "display_name": "fashion_model_orange_beaded_shirt.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/fashion_portrait_blue_silk_gown_vis.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/fashion_portrait_blue_silk_gown_vis.png",
+      "display_name": "fashion_portrait_blue_silk_gown_vis.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/fashion_portrait_red_canyon.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/fashion_portrait_red_canyon.png",
+      "display_name": "fashion_portrait_red_canyon.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/fighter_jet.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/fighter_jet.png",
       "display_name": "fighter_jet.png",
@@ -2459,6 +3239,26 @@
         "audio"
       ],
       "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/fish_audio_s3_pro_narration.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/fish_audio_s3_pro_narration.mp3",
+      "display_name": "fish_audio_s3_pro_narration.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/fish_head_skateboarder.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/fish_head_skateboarder.png",
+      "display_name": "fish_head_skateboarder.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/flf2v_demo_first_frame.png",
@@ -2611,6 +3411,26 @@
       "mime_type": "image/jpeg"
     },
     {
+      "file_path": "input/forest_rhino_ukiyoe.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/forest_rhino_ukiyoe.png",
+      "display_name": "forest_rhino_ukiyoe.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/fox_samurai_katana.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/fox_samurai_katana.png",
+      "display_name": "fox_samurai_katana.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/frame_interpolation-input.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/frame_interpolation-input.mp4",
       "display_name": "frame_interpolation-input.mp4",
@@ -2644,6 +3464,16 @@
       "file_path": "input/friends_enjoying_boba.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/friends_enjoying_boba.png",
       "display_name": "friends_enjoying_boba.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/frost_furred_yeti.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/frost_furred_yeti.png",
+      "display_name": "frost_furred_yeti.png",
       "tags": [
         "input",
         "image"
@@ -2711,6 +3541,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/futurist_pilot.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/futurist_pilot.mp4",
+      "display_name": "futurist_pilot.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/futuristic_brutalist_motorcycle.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/futuristic_brutalist_motorcycle.png",
       "display_name": "futuristic_brutalist_motorcycle.png",
@@ -2739,6 +3579,16 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/gallery_leap.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/gallery_leap.mp4",
+      "display_name": "gallery_leap.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/game_style.png",
@@ -2881,6 +3731,16 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/girl_red_umbrella_station.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/girl_red_umbrella_station.png",
+      "display_name": "girl_red_umbrella_station.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/girl_riding_a_wolf.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/girl_riding_a_wolf.png",
       "display_name": "girl_riding_a_wolf.png",
@@ -2899,6 +3759,26 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/glitter_girl_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/glitter_girl_portrait.png",
+      "display_name": "glitter_girl_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/glitter_girl_speech.flac",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/glitter_girl_speech.flac",
+      "display_name": "glitter_girl_speech.flac",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/flac"
     },
     {
       "file_path": "input/goat_horned_spirit_girl.png",
@@ -2964,6 +3844,16 @@
       "file_path": "input/green_chiffon_short_dress.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/green_chiffon_short_dress.png",
       "display_name": "green_chiffon_short_dress.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/green_floral_dress.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/green_floral_dress.png",
+      "display_name": "green_floral_dress.png",
       "tags": [
         "input",
         "image"
@@ -3081,6 +3971,46 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/h3_char_swap_reference.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_char_swap_reference.png",
+      "display_name": "h3_char_swap_reference.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/h3_char_swap_source.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_char_swap_source.png",
+      "display_name": "h3_char_swap_source.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/h3_copper_pilot.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_copper_pilot.png",
+      "display_name": "h3_copper_pilot.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/h3_dune_turn.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_dune_turn.mp4",
+      "display_name": "h3_dune_turn.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/h3_frame_ref_1.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_1.png",
       "display_name": "h3_frame_ref_1.png",
@@ -3139,6 +4069,16 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/hawk_portrait_narration.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/hawk_portrait_narration.mp3",
+      "display_name": "hawk_portrait_narration.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
     },
     {
       "file_path": "input/heygen_input.mp4",
@@ -3231,9 +4171,49 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/hovering_spaceship.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/hovering_spaceship.png",
+      "display_name": "hovering_spaceship.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/hw_fighter_source.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/hw_fighter_source.mp4",
+      "display_name": "hw_fighter_source.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/hw_product_source.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/hw_product_source.mp4",
+      "display_name": "hw_product_source.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/ice_cold_pup.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ice_cold_pup.png",
       "display_name": "ice_cold_pup.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/ice_palace_ref.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ice_palace_ref.png",
+      "display_name": "ice_palace_ref.png",
       "tags": [
         "input",
         "image"
@@ -3303,7 +4283,7 @@
     {
       "file_path": "input/image_flux2_input_Illustration.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/image_flux2_input_Illustration.png",
-      "display_name": "Input Illustration for Flux.2 Dev",
+      "display_name": "Input Illustration for FLUX.2 Dev",
       "tags": [
         "input",
         "image"
@@ -3313,7 +4293,7 @@
     {
       "file_path": "input/image_flux2_input_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/image_flux2_input_image.png",
-      "display_name": "Input Image for Flux.2 Dev",
+      "display_name": "Input Image for FLUX.2 Dev",
       "tags": [
         "input",
         "image"
@@ -3323,7 +4303,17 @@
     {
       "file_path": "input/image_flux2_input_ref_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/image_flux2_input_ref_image.png",
-      "display_name": "Input Ref Image for Flux.2 Dev",
+      "display_name": "Input Ref Image for FLUX.2 Dev",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/image_ideogram_4_6_image_edit_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/image_ideogram_4_6_image_edit_input.png",
+      "display_name": "Input for Ideogram 4.6 Dev: Image Edit",
       "tags": [
         "input",
         "image"
@@ -3344,6 +4334,16 @@
       "file_path": "input/image_omnigen2_image_edit_input_image.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/image_omnigen2_image_edit_input_image.png",
       "display_name": "Input Image for OmniGen2 Image Edit",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/image_p_h3_image_edit_atrium_day.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/image_p_h3_image_edit_atrium_day.png",
+      "display_name": "Atrium Day for P-H3-Image: Image Edit",
       "tags": [
         "input",
         "image"
@@ -3591,6 +4591,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/input_fish_audio_example.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/input_fish_audio_example.mp3",
+      "display_name": "input_fish_audio_example.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
       "file_path": "input/input_graphic-1x1.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/input_graphic-1x1.png",
       "display_name": "input_graphic-1x1.png",
@@ -3791,6 +4801,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/jackal_street.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/jackal_street.png",
+      "display_name": "jackal_street.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/japanese_street_alley.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/japanese_street_alley.png",
       "display_name": "japanese_street_alley.png",
@@ -3841,6 +4861,36 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/kangaroo_handbag.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kangaroo_handbag.mp4",
+      "display_name": "kangaroo_handbag.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/kid_inventor.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kid_inventor.png",
+      "display_name": "kid_inventor.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/kid_onknight_dragon.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kid_onknight_dragon.png",
+      "display_name": "kid_onknight_dragon.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/kitten_cop.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kitten_cop.mp4",
       "display_name": "kitten_cop.mp4",
@@ -3849,6 +4899,56 @@
         "video"
       ],
       "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/kling4_editorial_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kling4_editorial_portrait.png",
+      "display_name": "kling4_editorial_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/kling4_gown_input.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kling4_gown_input.mp4",
+      "display_name": "kling4_gown_input.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/kling4_image_edit_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kling4_image_edit_portrait.png",
+      "display_name": "kling4_image_edit_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/kling4_r2v_brutalist_hall.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kling4_r2v_brutalist_hall.png",
+      "display_name": "kling4_r2v_brutalist_hall.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/kling4_r2v_woman_copper_bob.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/kling4_r2v_woman_copper_bob.png",
+      "display_name": "kling4_r2v_woman_copper_bob.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/kling_avatar_input.mp3",
@@ -3904,6 +5004,16 @@
       "file_path": "input/krea_style_reference_image2.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/krea_style_reference_image2.png",
       "display_name": "krea_style_reference_image2.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/lastP_spin_jump_hole.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/lastP_spin_jump_hole.png",
+      "display_name": "lastP_spin_jump_hole.png",
       "tags": [
         "input",
         "image"
@@ -4024,6 +5134,36 @@
       "file_path": "input/lizard_rapper_in_bar.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/lizard_rapper_in_bar.png",
       "display_name": "lizard_rapper_in_bar.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/llm_atrium.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/llm_atrium.png",
+      "display_name": "llm_atrium.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/llm_pottery.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/llm_pottery.mp4",
+      "display_name": "llm_pottery.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/llm_sail.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/llm_sail.png",
+      "display_name": "llm_sail.png",
       "tags": [
         "input",
         "image"
@@ -4181,6 +5321,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/mage_crash_discovery_video.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mage_crash_discovery_video.mp4",
+      "display_name": "mage_crash_discovery_video.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/magical-portrait.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/magical-portrait.png",
       "display_name": "magical-portrait.png",
@@ -4204,6 +5354,26 @@
       "file_path": "input/man_3x3_contact_sheet.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/man_3x3_contact_sheet.png",
       "display_name": "man_3x3_contact_sheet.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/man_black_horse_surreal.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/man_black_horse_surreal.mp4",
+      "display_name": "man_black_horse_surreal.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/man_holding_milk_bottle.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/man_holding_milk_bottle.png",
+      "display_name": "man_holding_milk_bottle.png",
       "tags": [
         "input",
         "image"
@@ -4321,6 +5491,26 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/masked_pilot.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/masked_pilot.png",
+      "display_name": "masked_pilot.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/masked_woman_desert_golden_hour.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/masked_woman_desert_golden_hour.mp4",
+      "display_name": "masked_woman_desert_golden_hour.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/mech_comic_storyboard.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mech_comic_storyboard.png",
       "display_name": "mech_comic_storyboard.png",
@@ -4361,9 +5551,109 @@
       "mime_type": "audio/mpeg"
     },
     {
+      "file_path": "input/meshy_orbit_robot.glb",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/meshy_orbit_robot.glb",
+      "display_name": "meshy_orbit_robot.glb",
+      "tags": [
+        "input",
+        "file"
+      ],
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "file_path": "input/meshy_wing_reference.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/meshy_wing_reference.png",
+      "display_name": "meshy_wing_reference.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/midnight_coastal.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/midnight_coastal.png",
       "display_name": "midnight_coastal.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/midnight_owl.obj",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/midnight_owl.obj",
+      "display_name": "midnight_owl.obj",
+      "tags": [
+        "input",
+        "file"
+      ],
+      "mime_type": "model/obj"
+    },
+    {
+      "file_path": "input/midnight_owl_front.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/midnight_owl_front.png",
+      "display_name": "midnight_owl_front.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/midnight_owl_top.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/midnight_owl_top.png",
+      "display_name": "midnight_owl_top.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/miner_geometry.glb",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/miner_geometry.glb",
+      "display_name": "miner_geometry.glb",
+      "tags": [
+        "input",
+        "file"
+      ],
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "file_path": "input/miner_reference_back.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/miner_reference_back.png",
+      "display_name": "miner_reference_back.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/miner_reference_front.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/miner_reference_front.png",
+      "display_name": "miner_reference_front.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/miner_reference_left.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/miner_reference_left.png",
+      "display_name": "miner_reference_left.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/miner_reference_right.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/miner_reference_right.png",
+      "display_name": "miner_reference_right.png",
       "tags": [
         "input",
         "image"
@@ -4399,6 +5689,36 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/minotaur_guard.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/minotaur_guard.png",
+      "display_name": "minotaur_guard.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/mirror_salt_lake.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mirror_salt_lake.png",
+      "display_name": "mirror_salt_lake.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/mist_strider_car_crush.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mist_strider_car_crush.mp4",
+      "display_name": "mist_strider_car_crush.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/mixing_controlnets_pose_input.png",
@@ -4441,9 +5761,29 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/model_colorful_outfit.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/model_colorful_outfit.png",
+      "display_name": "model_colorful_outfit.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/model_red_curls_ring.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/model_red_curls_ring.png",
       "display_name": "model_red_curls_ring.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/model_turquoise_yellow_outfit.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/model_turquoise_yellow_outfit.png",
+      "display_name": "model_turquoise_yellow_outfit.png",
       "tags": [
         "input",
         "image"
@@ -4461,6 +5801,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/monster_sheet.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/monster_sheet.png",
+      "display_name": "monster_sheet.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/moonlit_cliff_house.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/moonlit_cliff_house.png",
       "display_name": "moonlit_cliff_house.png",
@@ -4471,6 +5821,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/morning_ferry_original.flac",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/morning_ferry_original.flac",
+      "display_name": "morning_ferry_original.flac",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/flac"
+    },
+    {
       "file_path": "input/motor_cycle.fbx",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/motor_cycle.fbx",
       "display_name": "motor_cycle.fbx",
@@ -4479,6 +5839,86 @@
         "file"
       ],
       "mime_type": "application/octet-stream"
+    },
+    {
+      "file_path": "input/mouse_gym_beats.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mouse_gym_beats.png",
+      "display_name": "mouse_gym_beats.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/mouse_gym_den.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mouse_gym_den.png",
+      "display_name": "mouse_gym_den.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/mouse_gym_kitchen_floor.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mouse_gym_kitchen_floor.png",
+      "display_name": "mouse_gym_kitchen_floor.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/mouse_gym_prop.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mouse_gym_prop.png",
+      "display_name": "mouse_gym_prop.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/mouse_gym_turnaround.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mouse_gym_turnaround.png",
+      "display_name": "mouse_gym_turnaround.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/muse_ginger_cat.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/muse_ginger_cat.mp4",
+      "display_name": "muse_ginger_cat.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/muse_peony_bud.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/muse_peony_bud.mp4",
+      "display_name": "muse_peony_bud.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/nano_banana_3_pool_base.jpg",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/nano_banana_3_pool_base.jpg",
+      "display_name": "nano_banana_3_pool_base.jpg",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/jpeg"
     },
     {
       "file_path": "input/nb2-single_image_sprite_sheet-input",
@@ -4509,6 +5949,16 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/neon_noodle_stall.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/neon_noodle_stall.mp4",
+      "display_name": "neon_noodle_stall.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/ninja.png",
@@ -4571,6 +6021,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/office_garden_169_outpaint.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/office_garden_169_outpaint.png",
+      "display_name": "office_garden_169_outpaint.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/old_bear.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/old_bear.png",
       "display_name": "old_bear.png",
@@ -4594,6 +6054,16 @@
       "file_path": "input/old_school_style_girl.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/old_school_style_girl.png",
       "display_name": "old_school_style_girl.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/opera_box_dog_reader.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/opera_box_dog_reader.png",
+      "display_name": "opera_box_dog_reader.png",
       "tags": [
         "input",
         "image"
@@ -4671,9 +6141,59 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/paper_boat_firefly.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/paper_boat_firefly.mp4",
+      "display_name": "paper_boat_firefly.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/path_of_the_cube.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/path_of_the_cube.png",
       "display_name": "path_of_the_cube.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/patina_brick_wall.jpg",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/patina_brick_wall.jpg",
+      "display_name": "patina_brick_wall.jpg",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/patina_chair_webbing.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/patina_chair_webbing.png",
+      "display_name": "patina_chair_webbing.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/patina_pbr_webbing_basecolor.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/patina_pbr_webbing_basecolor.png",
+      "display_name": "patina_pbr_webbing_basecolor.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/pelagic_avenue.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pelagic_avenue.png",
+      "display_name": "pelagic_avenue.png",
       "tags": [
         "input",
         "image"
@@ -4731,6 +6251,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/pink_hair_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pink_hair_portrait.png",
+      "display_name": "pink_hair_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/pink_lipstick.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pink_lipstick.png",
       "display_name": "pink_lipstick.png",
@@ -4781,6 +6311,36 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/pixverse_v6max_i2v_input_image.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pixverse_v6max_i2v_input_image.png",
+      "display_name": "pixverse_v6max_i2v_input_image.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/pixverse_v7_i2v_input_image.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pixverse_v7_i2v_input_image.png",
+      "display_name": "pixverse_v7_i2v_input_image.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/pixverse_v7_r2v_input_image.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pixverse_v7_r2v_input_image.png",
+      "display_name": "pixverse_v7_r2v_input_image.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/play_chess.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/play_chess.mp4",
       "display_name": "play_chess.mp4",
@@ -4801,6 +6361,26 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/pocket_watch_on_linen.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pocket_watch_on_linen.png",
+      "display_name": "pocket_watch_on_linen.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/polar_bear_bass_player.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/polar_bear_bass_player.png",
+      "display_name": "polar_bear_bass_player.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/pool_end_frame.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pool_end_frame.png",
       "display_name": "pool_end_frame.png",
@@ -4814,6 +6394,26 @@
       "file_path": "input/pool_start_frame.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pool_start_frame.png",
       "display_name": "pool_start_frame.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/porch_morning.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/porch_morning.png",
+      "display_name": "porch_morning.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/porch_sneeze.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/porch_sneeze.png",
+      "display_name": "porch_sneeze.png",
       "tags": [
         "input",
         "image"
@@ -4854,6 +6454,16 @@
       "file_path": "input/portrait_model_denim.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/portrait_model_denim.png",
       "display_name": "portrait_model_denim.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/portrait_young_man.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/portrait_young_man.png",
+      "display_name": "portrait_young_man.png",
       "tags": [
         "input",
         "image"
@@ -4961,6 +6571,16 @@
       "mime_type": "image/jpeg"
     },
     {
+      "file_path": "input/product_mint_carton.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/product_mint_carton.png",
+      "display_name": "product_mint_carton.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/product_photo.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/product_photo.png",
       "display_name": "product_photo.png",
@@ -4999,6 +6619,46 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/pruna_harbor_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pruna_harbor_portrait.png",
+      "display_name": "pruna_harbor_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/pruna_harbor_walk.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pruna_harbor_walk.mp4",
+      "display_name": "pruna_harbor_walk.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/pruna_radio_host.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pruna_radio_host.mp4",
+      "display_name": "pruna_radio_host.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/pruna_radio_line.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/pruna_radio_line.mp3",
+      "display_name": "pruna_radio_line.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
     },
     {
       "file_path": "input/psss_character.png",
@@ -5054,6 +6714,46 @@
       "file_path": "input/raccoon_rocker.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/raccoon_rocker.png",
       "display_name": "raccoon_rocker.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/racer.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/racer.png",
+      "display_name": "racer.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/rainbow_face_portrait_prism_video.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/rainbow_face_portrait_prism_video.mp4",
+      "display_name": "rainbow_face_portrait_prism_video.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/ramen_bowl_top_view.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ramen_bowl_top_view.png",
+      "display_name": "ramen_bowl_top_view.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/rangefinder.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/rangefinder.png",
+      "display_name": "rangefinder.png",
       "tags": [
         "input",
         "image"
@@ -5171,6 +6871,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/red_bowler_hat_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/red_bowler_hat_portrait.png",
+      "display_name": "red_bowler_hat_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/red_car.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/red_car.png",
       "display_name": "red_car.png",
@@ -5221,6 +6931,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/red_panda_flat_illustration.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/red_panda_flat_illustration.png",
+      "display_name": "red_panda_flat_illustration.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/red_sports_car_night.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/red_sports_car_night.png",
       "display_name": "red_sports_car_night.png",
@@ -5261,9 +6981,39 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/ref_pilot_profile.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ref_pilot_profile.png",
+      "display_name": "ref_pilot_profile.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/ref_popart_woman.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ref_popart_woman.png",
+      "display_name": "ref_popart_woman.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/ref_product_earbuds_blue.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ref_product_earbuds_blue.png",
       "display_name": "ref_product_earbuds_blue.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/ref_subject_station.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ref_subject_station.png",
+      "display_name": "ref_subject_station.png",
       "tags": [
         "input",
         "image"
@@ -5311,6 +7061,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/retro_crt_room.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/retro_crt_room.png",
+      "display_name": "retro_crt_room.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/retro_futuristic_home.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/retro_futuristic_home.png",
       "display_name": "retro_futuristic_home.png",
@@ -5331,9 +7091,29 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/retro_industrial_cityscape.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/retro_industrial_cityscape.png",
+      "display_name": "retro_industrial_cityscape.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/retro_office_car_scene.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/retro_office_car_scene.png",
       "display_name": "retro_office_car_scene.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/ring_spaceship.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ring_spaceship.png",
+      "display_name": "ring_spaceship.png",
       "tags": [
         "input",
         "image"
@@ -5391,6 +7171,46 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/robot_multiview_back.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/robot_multiview_back.png",
+      "display_name": "robot_multiview_back.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/robot_multiview_front.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/robot_multiview_front.png",
+      "display_name": "robot_multiview_front.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/robot_multiview_left.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/robot_multiview_left.png",
+      "display_name": "robot_multiview_left.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/robot_multiview_right.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/robot_multiview_right.png",
+      "display_name": "robot_multiview_right.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/robot_nun_pray.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/robot_nun_pray.png",
       "display_name": "robot_nun_pray.png",
@@ -5414,6 +7234,16 @@
       "file_path": "input/roller_coaster.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/roller_coaster.mp4",
       "display_name": "roller_coaster.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/rooftop_dancer.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/rooftop_dancer.mp4",
+      "display_name": "rooftop_dancer.mp4",
       "tags": [
         "input",
         "video"
@@ -5451,9 +7281,49 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/saffron_studio_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/saffron_studio_portrait.png",
+      "display_name": "saffron_studio_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/saintly_rose_portrait.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/saintly_rose_portrait.png",
       "display_name": "saintly_rose_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/salvage_diver.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/salvage_diver.png",
+      "display_name": "salvage_diver.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/samurai_standoff_battlefield.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/samurai_standoff_battlefield.png",
+      "display_name": "samurai_standoff_battlefield.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/scene_wide.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/scene_wide.png",
+      "display_name": "scene_wide.png",
       "tags": [
         "input",
         "image"
@@ -5571,6 +7441,26 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/sea_captain_narration.flac",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sea_captain_narration.flac",
+      "display_name": "sea_captain_narration.flac",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/flac"
+    },
+    {
+      "file_path": "input/sea_captain_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sea_captain_portrait.png",
+      "display_name": "sea_captain_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/seamless_loop_input.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/seamless_loop_input.mp4",
       "display_name": "seamless_loop_input.mp4",
@@ -5579,6 +7469,46 @@
         "video"
       ],
       "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/seed_audio_1_5_dubbing_input.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/seed_audio_1_5_dubbing_input.mp4",
+      "display_name": "seed_audio_1_5_dubbing_input.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/seed_audio_1_5_stem_input.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/seed_audio_1_5_stem_input.mp3",
+      "display_name": "seed_audio_1_5_stem_input.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/seed_audio_1_5_voice_ref_man.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/seed_audio_1_5_voice_ref_man.mp3",
+      "display_name": "seed_audio_1_5_voice_ref_man.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
+    },
+    {
+      "file_path": "input/seed_audio_1_5_voice_ref_woman.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/seed_audio_1_5_voice_ref_woman.mp3",
+      "display_name": "seed_audio_1_5_voice_ref_woman.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
     },
     {
       "file_path": "input/seed_audio_ref_audio1.mp3",
@@ -5594,6 +7524,16 @@
       "file_path": "input/selfie_cartoon_style.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/selfie_cartoon_style.png",
       "display_name": "selfie_cartoon_style.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/sensenova_u16_edit_women_in_car.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sensenova_u16_edit_women_in_car.png",
+      "display_name": "sensenova_u16_edit_women_in_car.png",
       "tags": [
         "input",
         "image"
@@ -5661,6 +7601,56 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/singer_on_stage.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/singer_on_stage.mp4",
+      "display_name": "singer_on_stage.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/singer_recast_reference.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/singer_recast_reference.png",
+      "display_name": "singer_recast_reference.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/sir_frog.obj",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sir_frog.obj",
+      "display_name": "sir_frog.obj",
+      "tags": [
+        "input",
+        "file"
+      ],
+      "mime_type": "model/obj"
+    },
+    {
+      "file_path": "input/sir_frog.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sir_frog.png",
+      "display_name": "sir_frog.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/sky_citadel_ring_collapse.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sky_citadel_ring_collapse.mp4",
+      "display_name": "sky_citadel_ring_collapse.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/sloth_bullfight.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sloth_bullfight.mp4",
       "display_name": "sloth_bullfight.mp4",
@@ -5669,6 +7659,16 @@
         "video"
       ],
       "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/sloth_courier.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sloth_courier.png",
+      "display_name": "sloth_courier.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/snake_detector.png",
@@ -5711,6 +7711,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/snow_queen_ref.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/snow_queen_ref.png",
+      "display_name": "snow_queen_ref.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/snowboard_rush.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/snowboard_rush.png",
       "display_name": "snowboard_rush.png",
@@ -5734,6 +7744,16 @@
       "file_path": "input/snowboarder.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/snowboarder.png",
       "display_name": "snowboarder.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/snowboarder_airborne.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/snowboarder_airborne.png",
+      "display_name": "snowboarder_airborne.png",
       "tags": [
         "input",
         "image"
@@ -5799,6 +7819,16 @@
         "video"
       ],
       "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/spartan_oath_poster.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/spartan_oath_poster.png",
+      "display_name": "spartan_oath_poster.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/spear_warrior.mp4",
@@ -5881,6 +7911,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/stratified_sandstone.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/stratified_sandstone.png",
+      "display_name": "stratified_sandstone.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/street_dance_drive.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/street_dance_drive.mp4",
       "display_name": "street_dance_drive.mp4",
@@ -5911,6 +7951,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/streetwear.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/streetwear.png",
+      "display_name": "streetwear.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/streetwear_fox.jpg",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/streetwear_fox.jpg",
       "display_name": "streetwear_fox.jpg",
@@ -5919,6 +7969,26 @@
         "image"
       ],
       "mime_type": "image/jpeg"
+    },
+    {
+      "file_path": "input/strelitzia.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/strelitzia.png",
+      "display_name": "strelitzia.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/studio_portrait_young.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/studio_portrait_young.png",
+      "display_name": "studio_portrait_young.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/subject-1.png",
@@ -6011,6 +8081,26 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/subway_blockout.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/subway_blockout.mp4",
+      "display_name": "subway_blockout.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/subway_eyeless_woman.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/subway_eyeless_woman.png",
+      "display_name": "subway_eyeless_woman.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/subway_guitar_busker.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/subway_guitar_busker.mp4",
       "display_name": "subway_guitar_busker.mp4",
@@ -6021,6 +8111,16 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/subway_interior.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/subway_interior.png",
+      "display_name": "subway_interior.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/subway_musician.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/subway_musician.mp4",
       "display_name": "subway_musician.mp4",
@@ -6029,6 +8129,26 @@
         "video"
       ],
       "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/subway_passengers.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/subway_passengers.png",
+      "display_name": "subway_passengers.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/subway_pov_woman.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/subway_pov_woman.png",
+      "display_name": "subway_pov_woman.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/suit_3x3_contact_sheet.png",
@@ -6074,6 +8194,26 @@
       "file_path": "input/sunset_city_skateboarder.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sunset_city_skateboarder.mp4",
       "display_name": "sunset_city_skateboarder.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/surreal_rendering_modern.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/surreal_rendering_modern.png",
+      "display_name": "surreal_rendering_modern.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/swimcap_glass_pop_video.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/swimcap_glass_pop_video.mp4",
+      "display_name": "swimcap_glass_pop_video.mp4",
       "tags": [
         "input",
         "video"
@@ -6291,6 +8431,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/tiefling_sorcerer.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/tiefling_sorcerer.png",
+      "display_name": "tiefling_sorcerer.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/tokyo_street.mp4",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/tokyo_street.mp4",
       "display_name": "tokyo_street.mp4",
@@ -6301,9 +8451,79 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/topaz_forge.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/topaz_forge.mp4",
+      "display_name": "topaz_forge.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/topaz_owl.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/topaz_owl.mp4",
+      "display_name": "topaz_owl.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/topaz_rally.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/topaz_rally.mp4",
+      "display_name": "topaz_rally.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/topaz_twilight.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/topaz_twilight.mp4",
+      "display_name": "topaz_twilight.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/topaz_wonder4_collage_lowres.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/topaz_wonder4_collage_lowres.png",
+      "display_name": "topaz_wonder4_collage_lowres.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/toy.glb",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/toy.glb",
       "display_name": "toy.glb",
+      "tags": [
+        "input",
+        "file"
+      ],
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "file_path": "input/toy_knight.glb",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/toy_knight.glb",
+      "display_name": "toy_knight.glb",
+      "tags": [
+        "input",
+        "file"
+      ],
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "file_path": "input/toy_rocket.glb",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/toy_rocket.glb",
+      "display_name": "toy_rocket.glb",
       "tags": [
         "input",
         "file"
@@ -6331,6 +8551,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/twin_engine_interceptor.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/twin_engine_interceptor.png",
+      "display_name": "twin_engine_interceptor.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/two_character_talking.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/two_character_talking.png",
       "display_name": "two_character_talking.png",
@@ -6344,6 +8574,16 @@
       "file_path": "input/two_characters.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/two_characters.png",
       "display_name": "two_characters.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/two_women_berets_floral_jackets.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/two_women_berets_floral_jackets.png",
+      "display_name": "two_women_berets_floral_jackets.png",
       "tags": [
         "input",
         "image"
@@ -6401,6 +8641,66 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/utility_image_segment_wevisone_vl_input.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/utility_image_segment_wevisone_vl_input.png",
+      "display_name": "Input for Image Segmentation: WeVisOne-VL",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/utility_relayvsr_video_x2_upscale_input.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/utility_relayvsr_video_x2_upscale_input.mp4",
+      "display_name": "Input for Video Upscale: RelayVSR 2x",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/veed_clean_audio_input_h3_omniref_person_dialogue_plus_noise.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/veed_clean_audio_input_h3_omniref_person_dialogue_plus_noise.mp4",
+      "display_name": "veed_clean_audio_input_h3_omniref_person_dialogue_plus_noise.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/veed_clean_audio_noisy_input.wav",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/veed_clean_audio_noisy_input.wav",
+      "display_name": "veed_clean_audio_noisy_input.wav",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/wav"
+    },
+    {
+      "file_path": "input/veed_lipsync_rainbow_night_speech.wav",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/veed_lipsync_rainbow_night_speech.wav",
+      "display_name": "veed_lipsync_rainbow_night_speech.wav",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/wav"
+    },
+    {
+      "file_path": "input/vermilion_silk.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/vermilion_silk.png",
+      "display_name": "vermilion_silk.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/victory_cover.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/victory_cover.png",
       "display_name": "victory_cover.png",
@@ -6418,7 +8718,7 @@
         "input",
         "audio"
       ],
-      "mime_type": "audio/x-wav"
+      "mime_type": "audio/wav"
     },
     {
       "file_path": "input/video_humo_reference_image.png",
@@ -6741,6 +9041,66 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/viggle_midnight_stage.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/viggle_midnight_stage.mp4",
+      "display_name": "viggle_midnight_stage.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/viggle_podium_driver.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/viggle_podium_driver.png",
+      "display_name": "viggle_podium_driver.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/viggle_remake_ballet_driving.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/viggle_remake_ballet_driving.mp4",
+      "display_name": "viggle_remake_ballet_driving.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/viggle_remake_goose_character.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/viggle_remake_goose_character.png",
+      "display_name": "viggle_remake_goose_character.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/viggle_silver_jacket.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/viggle_silver_jacket.png",
+      "display_name": "viggle_silver_jacket.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/viggle_victory.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/viggle_victory.mp4",
+      "display_name": "viggle_victory.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/viking_wolf_rune_axe.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/viking_wolf_rune_axe.png",
       "display_name": "viking_wolf_rune_axe.png",
@@ -6811,6 +9171,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/vintage_yellow_taxi.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/vintage_yellow_taxi.png",
+      "display_name": "vintage_yellow_taxi.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/virtual_character_ref.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/virtual_character_ref.png",
       "display_name": "virtual_character_ref.png",
@@ -6841,9 +9211,29 @@
       "mime_type": "audio/mpeg"
     },
     {
+      "file_path": "input/volcanic_canyon.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/volcanic_canyon.png",
+      "display_name": "volcanic_canyon.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/vortex_shoe.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/vortex_shoe.png",
       "display_name": "vortex_shoe.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/voxel_console_source.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/voxel_console_source.png",
+      "display_name": "voxel_console_source.png",
       "tags": [
         "input",
         "image"
@@ -6961,6 +9351,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/wan_coastal_rider_source.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/wan_coastal_rider_source.mp4",
+      "display_name": "wan_coastal_rider_source.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
       "file_path": "input/wan_dancer_reference_audio.mp3",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/wan_dancer_reference_audio.mp3",
       "display_name": "wan_dancer_reference_audio.mp3",
@@ -6971,6 +9371,16 @@
       "mime_type": "audio/mpeg"
     },
     {
+      "file_path": "input/wan_rider_midnight.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/wan_rider_midnight.png",
+      "display_name": "wan_rider_midnight.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/warm_living_room.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/warm_living_room.png",
       "display_name": "warm_living_room.png",
@@ -6979,6 +9389,16 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/warrior_rough_composite_grassland.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/warrior_rough_composite_grassland.mp4",
+      "display_name": "warrior_rough_composite_grassland.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/wasteland_merchant.png",
@@ -7001,9 +9421,39 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/watch_spa_black.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/watch_spa_black.png",
+      "display_name": "watch_spa_black.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/western_rider.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/western_rider.png",
       "display_name": "western_rider.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/whale_sky_sea_layout.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/whale_sky_sea_layout.mp4",
+      "display_name": "whale_sky_sea_layout.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/whale_sky_sea_look.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/whale_sky_sea_look.png",
+      "display_name": "whale_sky_sea_look.png",
       "tags": [
         "input",
         "image"
@@ -7051,6 +9501,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/wide_format_digital_render.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/wide_format_digital_render.png",
+      "display_name": "wide_format_digital_render.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/wild_run.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/wild_run.png",
       "display_name": "wild_run.png",
@@ -7069,6 +9529,16 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/window_notes_narration.mp3",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/window_notes_narration.mp3",
+      "display_name": "window_notes_narration.mp3",
+      "tags": [
+        "input",
+        "audio"
+      ],
+      "mime_type": "audio/mpeg"
     },
     {
       "file_path": "input/wine_bottle_brand_ref.png",
@@ -7101,6 +9571,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/withered_hydrangeas_still_life_vintage_lit.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/withered_hydrangeas_still_life_vintage_lit.png",
+      "display_name": "withered_hydrangeas_still_life_vintage_lit.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/woman_behind_veil.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/woman_behind_veil.png",
       "display_name": "woman_behind_veil.png",
@@ -7121,6 +9601,16 @@
       "mime_type": "video/mp4"
     },
     {
+      "file_path": "input/woman_gold_earring_teal_top_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/woman_gold_earring_teal_top_portrait.png",
+      "display_name": "woman_gold_earring_teal_top_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/woman_holding_face_oil.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/woman_holding_face_oil.png",
       "display_name": "woman_holding_face_oil.png",
@@ -7129,6 +9619,16 @@
         "image"
       ],
       "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/woman_holding_lilies.mp4",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/woman_holding_lilies.mp4",
+      "display_name": "woman_holding_lilies.mp4",
+      "tags": [
+        "input",
+        "video"
+      ],
+      "mime_type": "video/mp4"
     },
     {
       "file_path": "input/woman_holding_the_pineapple.mp4",
@@ -7189,6 +9689,26 @@
         "video"
       ],
       "mime_type": "video/mp4"
+    },
+    {
+      "file_path": "input/woman_with_flower_swim_shot.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/woman_with_flower_swim_shot.png",
+      "display_name": "woman_with_flower_swim_shot.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/woman_with_hawk_portrait.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/woman_with_hawk_portrait.png",
+      "display_name": "woman_with_hawk_portrait.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
     },
     {
       "file_path": "input/woman_with_paper.mp4",
@@ -7341,6 +9861,16 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/yellow_fuzzy_smiley.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/yellow_fuzzy_smiley.png",
+      "display_name": "yellow_fuzzy_smiley.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/yellow_lens_girl.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/yellow_lens_girl.png",
       "display_name": "yellow_lens_girl.png",
@@ -7361,9 +9891,29 @@
       "mime_type": "image/png"
     },
     {
+      "file_path": "input/yellow_plane_ref.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/yellow_plane_ref.png",
+      "display_name": "yellow_plane_ref.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
       "file_path": "input/young_baseball_player.png",
       "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/young_baseball_player.png",
       "display_name": "young_baseball_player.png",
+      "tags": [
+        "input",
+        "image"
+      ],
+      "mime_type": "image/png"
+    },
+    {
+      "file_path": "input/young_man_windblown.png",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/young_man_windblown.png",
+      "display_name": "young_man_windblown.png",
       "tags": [
         "input",
         "image"

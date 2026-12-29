@@ -88,6 +88,18 @@ BUNDLE_TARGETS = {
     / "src"
     / "comfyui_workflow_templates_media_assets_02"
     / "templates",
+    "media-assets-03": ROOT
+    / "packages"
+    / "media_assets_03"
+    / "src"
+    / "comfyui_workflow_templates_media_assets_03"
+    / "templates",
+    "media-assets-04": ROOT
+    / "packages"
+    / "media_assets_04"
+    / "src"
+    / "comfyui_workflow_templates_media_assets_04"
+    / "templates",
 }
 BUNDLES_CONFIG = ROOT / "bundles.json"
 
@@ -240,7 +252,7 @@ def load_logo_bundle_config() -> tuple[set[str], str]:
     list update.
     """
     if not VERSION_POLICY_FILE.exists():
-        return set(), "media-assets-02"
+        return set(), "media-assets-04"
     with VERSION_POLICY_FILE.open("r", encoding="utf-8") as f:
         policy = json.load(f)
     frozen_logos = {str(path) for path in policy.get("frozen_logo_assets", [])}
@@ -257,19 +269,15 @@ def load_logo_bundle_config() -> tuple[set[str], str]:
     bundle = str(
         policy.get("additive_logo_bundle")
         or policy.get("recommended_asset_bundle")
-        or "media-assets-02"
+        or "media-assets-04"
     )
     if bundle not in BUNDLE_TARGETS:
         raise SystemExit(f"Unknown additive_logo_bundle in version policy: {bundle}")
     return frozen_logos, bundle
 
 
-def build_manifest(filter_pip: bool = True, excluded_names: Optional[frozenset] = None):
-    bundle_map = load_bundles_config()
-    frozen_logos, additive_logo_bundle = load_logo_bundle_config()
-    if excluded_names is None:
-        excluded_names = get_pip_excluded_template_names() if filter_pip else frozenset()
-
+def validate_bundle_assignments(bundle_map: dict) -> None:
+    """Every templates/*.json must be assigned, and no entry may point nowhere."""
     declared_templates = {tpl for templates in bundle_map.values() for tpl in templates}
     on_disk_templates = {
         entry.name[:-5] for entry in TEMPLATES_DIR.iterdir() if entry.name.endswith(".json")
@@ -288,6 +296,15 @@ def build_manifest(filter_pip: bool = True, excluded_names: Optional[frozenset] 
             "bundles.json references templates that do not exist: "
             + ", ".join(missing_on_disk)
         )
+
+
+def build_manifest(filter_pip: bool = True, excluded_names: Optional[frozenset] = None):
+    bundle_map = load_bundles_config()
+    frozen_logos, additive_logo_bundle = load_logo_bundle_config()
+    if excluded_names is None:
+        excluded_names = get_pip_excluded_template_names() if filter_pip else frozenset()
+
+    validate_bundle_assignments(bundle_map)
 
     templates = []
     for bundle, template_ids in bundle_map.items():
@@ -484,12 +501,30 @@ def main():
             "requiresCustomNodes ones. Use this to revert the filtering behaviour temporarily."
         ),
     )
+    parser.add_argument(
+        "--check-only",
+        action="store_true",
+        help=(
+            "Validate bundles.json assignments only (unknown bundle keys, duplicate "
+            "assignments, templates missing from bundles.json, stale bundle entries) "
+            "and exit without building the manifest or writing anything."
+        ),
+    )
     args = parser.parse_args()
 
     if not TEMPLATES_DIR.exists():
         raise SystemExit(f"Templates directory not found: {TEMPLATES_DIR}")
     filter_pip = not args.no_filter
     excluded_names = get_pip_excluded_template_names() if filter_pip else frozenset()
+    if args.check_only:
+        bundle_map = load_bundles_config()
+        validate_bundle_assignments(bundle_map)
+        total = sum(len(templates) for templates in bundle_map.values())
+        print(
+            f"✅ bundles.json is valid: {total} templates across "
+            f"{len(bundle_map)} bundles (no files written)"
+        )
+        return
     manifest = build_manifest(filter_pip=filter_pip, excluded_names=excluded_names)
     write_manifest(manifest, dry_run=args.dry_run)
     sync_bundle_directories(
